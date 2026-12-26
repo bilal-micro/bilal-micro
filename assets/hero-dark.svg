@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="hero-dark-title hero-dark-desc">
+  <title id="hero-dark-title">Bilal Hassan — Software Engineer and AI Systems Builder</title>
+  <desc id="hero-dark-desc">Dark mode profile header banner for Bilal Hassan (bilal-micro), Software Engineer and AI Systems Builder from Luxor, Egypt.</desc>
+  <defs>
+    <clipPath id="frame-clip">
+      <rect x="1" y="1" width="1198" height="318" rx="20" />
+    </clipPath>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111C33" />
+    </linearGradient>
+    <radialGradient id="glow-indigo" cx="18%" cy="15%" r="52%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="88%" cy="85%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="role-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A5B4FC" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <pattern id="grid-pattern" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.10" />
+    </pattern>
+  </defs>
+
+  <style>
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .pulse-dot { animation: pulse 2.8s ease-in-out infinite; transform-origin: 70px 61px; }
+    .blink-cursor { animation: blink 1.2s steps(2, start) infinite; }
+    .ambient-orb { animation: floatGlow 7s ease-in-out infinite alternate; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes floatGlow {
+      0% { transform: translate(0px, 0px); }
+      100% { transform: translate(16px, -10px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-dot, .blink-cursor, .ambient-orb { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#frame-clip)">
+    <rect width="1200" height="320" fill="url(#bg-grad)" />
+    <rect width="1200" height="320" fill="url(#grid-pattern)" />
+    <ellipse class="ambient-orb" cx="220" cy="40" rx="340" ry="200" fill="url(#glow-indigo)" />
+    <ellipse class="ambient-orb" cx="1040" cy="285" rx="340" ry="190" fill="url(#glow-cyan)" />
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accent-bar)" />
+
+    <!-- Top status badge -->
+    <rect x="52" y="44" width="276" height="34" rx="17" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+    <circle cx="70" cy="61" r="4.5" fill="#34D399" class="pulse-dot" />
+    <text x="84" y="65.5" class="mono" font-size="13" font-weight="600" fill="#CBD5E1" letter-spacing="0.8">BILAL-MICRO // LUXOR, EG</text>
+
+    <!-- Primary Heading -->
+    <text x="52" y="142" class="sans" font-size="54" font-weight="700" fill="#F8FAFC" letter-spacing="-1.2">Bilal Hassan</text>
+
+    <!-- Role Subtitle -->
+    <text x="52" y="182" class="sans" font-size="22" font-weight="600" fill="url(#role-grad)">Software Engineer &amp; AI Systems Builder</text>
+
+    <!-- Concise Value Line -->
+    <text x="52" y="216" class="sans" font-size="15.5" font-weight="400" fill="#94A3B8">Designing agentic AI platforms, backend architectures, and developer automation.</text>
+
+    <!-- Focus Pillar Chips -->
+    <g transform="translate(52, 240)">
+      <rect x="0" y="0" width="154" height="34" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1" />
+      <text x="77" y="21.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">AI Agents &amp; NLP</text>
+
+      <rect x="166" y="0" width="168" height="34" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1" />
+      <text x="250" y="21.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">Python · C# / .NET</text>
+
+      <rect x="346" y="0" width="174" height="34" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1" />
+      <text x="433" y="21.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">React · Linux CLI</text>
+    </g>
+
+    <!-- Right-side Architectural Profile Card -->
+    <g transform="translate(744, 44)">
+      <rect x="0" y="0" width="404" height="232" rx="16" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="1.2" />
+      <rect x="0" y="0" width="404" height="38" rx="16" fill="#1E293B" fill-opacity="0.7" />
+      <rect x="0" y="22" width="404" height="16" fill="#1E293B" fill-opacity="0.7" />
+      <line x1="0" y1="38" x2="404" y2="38" stroke="#334155" stroke-width="1" />
+
+      <circle cx="22" cy="19" r="5" fill="#475569" />
+      <circle cx="38" cy="19" r="5" fill="#475569" />
+      <circle cx="54" cy="19" r="5" fill="#38BDF8" fill-opacity="0.85" />
+      <text x="74" y="23.5" class="mono" font-size="12.5" font-weight="500" fill="#94A3B8">engineer.profile.ts</text>
+
+      <text x="22" y="68" class="mono" font-size="13.5" fill="#818CF8">const <tspan fill="#F8FAFC">bilal</tspan> <tspan fill="#94A3B8">=</tspan> <tspan fill="#38BDF8">{</tspan></text>
+      <text x="38" y="96" class="mono" font-size="13.5" fill="#94A3B8">role: <tspan fill="#E2E8F0">"Software Engineer"</tspan>,</text>
+      <text x="38" y="122" class="mono" font-size="13.5" fill="#94A3B8">focus: <tspan fill="#38BDF8">["AI Agents", "Backend"]</tspan>,</text>
+      <text x="38" y="148" class="mono" font-size="13.5" fill="#94A3B8">core: <tspan fill="#A5B4FC">["Python", "C#", "React"]</tspan>,</text>
+      <text x="38" y="174" class="mono" font-size="13.5" fill="#94A3B8">craft: <tspan fill="#E2E8F0">"Clean Systems A→Z"</tspan>,</text>
+      <text x="38" y="200" class="mono" font-size="13.5" fill="#94A3B8">status: <tspan fill="#34D399">"Shipping"</tspan><tspan class="blink-cursor" fill="#38BDF8">_</tspan></text>
+      <text x="22" y="220" class="mono" font-size="13.5" fill="#38BDF8">};</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="318" rx="20" fill="none" stroke="#334155" stroke-width="1.5" />
+</svg>
