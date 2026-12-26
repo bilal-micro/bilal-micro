@@ -1,33 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-labelledby="footer-light-title">
-  <title id="footer-light-title">Bilal Hassan — Always Learning, Always Shipping</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-labelledby="footer-light-title footer-light-desc">
+  <title id="footer-light-title">Work With Belal Hassan — Architect for Scale and Zero-Downtime Production</title>
+  <desc id="footer-light-desc">Light mode conversion close footer banner with headline, 99.9% reliability subline, and direct email, portfolio, and EZ Health links.</desc>
   <defs>
     <clipPath id="footer-clip">
-      <rect x="1" y="1" width="1198" height="114" rx="16" />
+      <rect x="1" y="1" width="1198" height="126" rx="18" />
     </clipPath>
     <linearGradient id="f-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#F8FAFC" />
       <stop offset="100%" stop-color="#EEF2FF" />
     </linearGradient>
+    <linearGradient id="f-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.2" />
+    </linearGradient>
     <linearGradient id="wave-1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.16" />
-      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.14" />
-      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.16" />
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.12" />
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.12" />
     </linearGradient>
     <linearGradient id="wave-2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.12" />
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.10" />
     </linearGradient>
   </defs>
   <style>
     .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .wave-soft { animation: waveBreath 6s ease-in-out infinite alternate; }
+    @keyframes waveBreath {
+      0% { opacity: 0.78; }
+      100% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
   </style>
   <g clip-path="url(#footer-clip)">
-    <rect width="1200" height="116" fill="url(#f-bg)" />
-    <path d="M0 78 Q 300 42 600 74 T 1200 68 L 1200 116 L 0 116 Z" fill="url(#wave-1)" />
-    <path d="M0 90 Q 320 64 640 88 T 1200 84 L 1200 116 L 0 116 Z" fill="url(#wave-2)" />
-    <text x="600" y="46" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#0F172A">Built with precision — always learning, always shipping.</text>
-    <text x="600" y="72" text-anchor="middle" class="mono" font-size="12.5" font-weight="500" fill="#475569">github.com/bilal-micro  •  Luxor, Egypt</text>
+    <rect width="1200" height="128" fill="url(#f-bg)" />
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#f-accent)" />
+    <path class="wave-soft" d="M0 98 Q 300 72 600 96 T 1200 90 L 1200 128 L 0 128 Z" fill="url(#wave-1)" />
+    <path d="M0 108 Q 320 88 640 108 T 1200 104 L 1200 128 L 0 128 Z" fill="url(#wave-2)" />
+    <text x="600" y="42" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#0F172A">Building a mission-critical SaaS, AI workflow, or scaling your backend team?</text>
+    <text x="600" y="68" text-anchor="middle" class="sans" font-size="13.5" font-weight="400" fill="#334155">Let's architect it for 99.9% reliability from day one.</text>
+    <text x="600" y="99" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#4338CA">belal.hassan.saady@gmail.com  •  belal-hassan.com  •  ezhealth.cloud</text>
   </g>
-  <rect x="1" y="1" width="1198" height="114" rx="16" fill="none" stroke="#CBD5E1" stroke-width="1.2" />
+  <rect x="1" y="1" width="1198" height="126" rx="18" fill="none" stroke="#CBD5E1" stroke-width="1.2" />
 </svg>

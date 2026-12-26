@@ -17,10 +17,16 @@
 ## 2. Brand Direction, Imagery Art Direction & Web Benchmarks
 
 ### Brand Identity
-- **Owner:** Bilal Hassan (`@bilal-micro`) — Software Engineer & AI Systems Builder (Luxor, Egypt).
+- **Owner:** Belal Hassan Saady (`@bilal-micro`) — Senior Backend & Full-Stack Architect (Egypt • Remote across UAE, Saudi Arabia & Global).
+- **Flagship Links:** Portfolio (`https://belal-hassan.com`), Founder & Backend Architect at EZ Health (`https://ezhealth.cloud`), CoderRoad Technical Blog (`https://coderroad.blogspot.com/p/blog-page.html`), Email (`belal.hassan.saady@gmail.com`).
 - **Aesthetic:** **Modern Executive Engineering** — calm Slate surfaces, crisp geometric grid accents, and a unified single-family Electric Indigo + Sky Cyan accent system. Zero carnival-colored badge walls or clashing raw reds/purples.
+- **Privacy Guard:** Never publish private CV contact data (e.g., personal phone numbers or raw PDFs inside `CVS/`) on the public GitHub profile.
 - **Imagery Art Direction:**
-  - **Bespoke Local Vector Anchors:** Custom Light & Dark SVG hero (`1200×320`) and footer (`1200×120`) committed inside `assets/` for instant GitHub CDN delivery, razor-sharp Retina scaling, zero third-party outages, and exact token parity.
+  - **Bespoke Local Vector Anchors:** Four custom Light & Dark SVG pairs committed inside `assets/` for instant GitHub CDN delivery, razor-sharp Retina scaling, zero third-party outages, and exact token parity:
+    - `assets/hero-{dark,light}.svg` (`1200×320`) — Conversion-led Hero Banner with widened availability pill, outcome subtitle, 3 proof chips, and `belal.impact.ts` code card.
+    - `assets/impact-strip-{dark,light}.svg` (`1200×128`) — 4-card Verified Production Impact strip (`100+` Technical Articles, `-80%`, `50%`, `8h → 15m`) with source attribution tags.
+    - `assets/capabilities-{dark,light}.svg` (`1200×236`) — 3-column "How I Help Teams & Founders" executive architecture grid with inline geometric vector stroke icons (zero emojis inside SVGs).
+    - `assets/footer-{dark,light}.svg` (`1200×128`) — High-intent conversion close banner with headline, reliability subline, and direct contact strip.
   - **Dynamic Data Visuals:** Only live-verified (`HTTP 200`) adaptive SVG widgets wrapped in native HTML `<picture>` tags so cards never clash with GitHub Light or Dark canvases.
 
 ### Verified Web Benchmarks
@@ -70,7 +76,7 @@ Always use standard HTML `<picture>` elements instead of deprecated `#gh-dark-mo
 ## 5. Responsive Layout & Tier A Living Motion
 
 ### Responsive Constraints (GitHub Desktop vs. Mobile App)
-- **Desktop (`>=1024px`):** GitHub renders profile READMEs inside an `~896px` container. Hero and footer SVGs span `width="100%"` with locked `viewBox` (`1200×320` and `1200×120`, zero CLS). Stats cards sit side-by-side cleanly (`49%` / natural SVG widths that wrap cleanly without clipping).
+- **Desktop (`>=1024px`):** GitHub renders profile READMEs inside an `~896px` container. All four local SVG pairs span `width="100%"` with locked `viewBox` dimensions (`1200×320`, `1200×128`, `1200×236`, and `1200×128` — zero CLS). Stats cards sit side-by-side cleanly (`49%` / natural SVG widths that wrap cleanly without clipping).
 - **Mobile (`<768px`):** Every image uses relative percentage or bounded widths so `scrollWidth <= innerWidth` (zero horizontal bleed). Secondary tooling sits inside a clean `<details>` accordion to prevent vertical bloat.
 
 ### Tier A — Expressive Showcase Motion
@@ -83,6 +89,6 @@ Always use standard HTML `<picture>` elements instead of deprecated `#gh-dark-mo
 ## 6. Resilience, External Embeds & Quality Gates
 
 1. **Zero Unverified Endpoints:** Every third-party badge or stats URL MUST be verified `HTTP 200` (`image/svg+xml`) before shipping. Unhealthy providers (`503`/`402`) are never embedded.
-2. **Self-Hosted Core Visuals:** Hero and footer visuals live locally inside `./assets/` so the profile identity never breaks even if external third-party services experience downtime.
+2. **Self-Hosted Core Visuals:** Hero, impact strip, capabilities grid, and footer visuals live locally inside `./assets/` so the profile identity and core proof sections never break even if external third-party services experience downtime.
 3. **Valid Markup Only:** No unclosed HTML tags, no invalid `</img>` closing tags, no broken Markdown link brackets, and 100% descriptive `alt` attributes.
 4. **File Size Discipline:** Keep `README.md`, `docs/DESIGN_SYSTEM.md`, and every individual SVG well under `600` lines.

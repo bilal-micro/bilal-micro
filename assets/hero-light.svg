@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="hero-light-title hero-light-desc">
-  <title id="hero-light-title">Bilal Hassan — Software Engineer and AI Systems Builder</title>
-  <desc id="hero-light-desc">Light mode profile header banner for Bilal Hassan (bilal-micro), Software Engineer and AI Systems Builder from Luxor, Egypt.</desc>
+  <title id="hero-light-title">Belal Hassan Saady — Backend and AI Systems Architect for High-Scale SaaS</title>
+  <desc id="hero-light-desc">Light mode profile header banner for Belal Hassan Saady (bilal-micro): open to staff roles and SaaS advisory, remote; Founder of EZ Health; distributed SaaS, microservices, and AI automation.</desc>
   <defs>
     <clipPath id="frame-clip">
       <rect x="1" y="1" width="1198" height="318" rx="20" />
@@ -63,32 +63,32 @@
     <rect x="0" y="0" width="1200" height="3" fill="url(#accent-bar)" />
 
     <!-- Top status badge -->
-    <rect x="52" y="44" width="276" height="34" rx="17" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <rect x="52" y="44" width="418" height="34" rx="17" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
     <circle cx="70" cy="61" r="4.5" fill="#059669" class="pulse-dot" />
-    <text x="84" y="65.5" class="mono" font-size="13" font-weight="600" fill="#334155" letter-spacing="0.8">BILAL-MICRO // LUXOR, EG</text>
+    <text x="84" y="65.5" class="mono" font-size="12.5" font-weight="600" fill="#334155" letter-spacing="0.5">OPEN TO STAFF ROLES &amp; SAAS ADVISORY // REMOTE</text>
 
     <!-- Primary Heading -->
-    <text x="52" y="142" class="sans" font-size="54" font-weight="700" fill="#0F172A" letter-spacing="-1.2">Bilal Hassan</text>
+    <text x="52" y="138" class="sans" font-size="54" font-weight="700" fill="#0F172A" letter-spacing="-1.2">Belal Hassan</text>
 
-    <!-- Role Subtitle -->
-    <text x="52" y="182" class="sans" font-size="22" font-weight="600" fill="url(#role-grad)">Software Engineer &amp; AI Systems Builder</text>
+    <!-- Outcome Subtitle -->
+    <text x="52" y="180" class="sans" font-size="21" font-weight="600" fill="url(#role-grad)">Backend &amp; AI Systems Architect for High-Scale SaaS</text>
 
-    <!-- Concise Value Line -->
-    <text x="52" y="216" class="sans" font-size="15.5" font-weight="400" fill="#475569">Designing agentic AI platforms, backend architectures, and developer automation.</text>
+    <!-- Value Subline -->
+    <text x="52" y="214" class="sans" font-size="15" font-weight="400" fill="#475569">Founder @ EZ Health • 5+ yrs shipping distributed SaaS, microservices &amp; AI systems.</text>
 
-    <!-- Focus Pillar Chips -->
+    <!-- Proof Chips -->
     <g transform="translate(52, 240)">
-      <rect x="0" y="0" width="154" height="34" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-      <text x="77" y="21.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#1E293B">AI Agents &amp; NLP</text>
+      <rect x="0" y="0" width="188" height="34" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <text x="94" y="21.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#1E293B">Multi-Tenant SaaS</text>
 
-      <rect x="166" y="0" width="168" height="34" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-      <text x="250" y="21.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#1E293B">Python · C# / .NET</text>
+      <rect x="200" y="0" width="192" height="34" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <text x="296" y="21.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#1E293B">50+ Node AI Flows</text>
 
-      <rect x="346" y="0" width="174" height="34" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-      <text x="433" y="21.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#1E293B">React · Linux CLI</text>
+      <rect x="404" y="0" width="200" height="34" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <text x="504" y="21.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#1E293B">Meta Partner · ZATCA</text>
     </g>
 
-    <!-- Right-side Architectural Profile Card -->
+    <!-- Right-side Impact Code Card -->
     <g transform="translate(744, 44)">
       <rect x="0" y="0" width="404" height="232" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
       <rect x="0" y="0" width="404" height="38" rx="16" fill="#F1F5F9" />
@@ -98,15 +98,15 @@
       <circle cx="22" cy="19" r="5" fill="#CBD5E1" />
       <circle cx="38" cy="19" r="5" fill="#CBD5E1" />
       <circle cx="54" cy="19" r="5" fill="#4F46E5" fill-opacity="0.85" />
-      <text x="74" y="23.5" class="mono" font-size="12.5" font-weight="500" fill="#475569">engineer.profile.ts</text>
+      <text x="74" y="23.5" class="mono" font-size="12.5" font-weight="500" fill="#475569">belal.impact.ts</text>
 
-      <text x="22" y="68" class="mono" font-size="13.5" fill="#4F46E5">const <tspan fill="#0F172A">bilal</tspan> <tspan fill="#64748B">=</tspan> <tspan fill="#0284C7">{</tspan></text>
-      <text x="38" y="96" class="mono" font-size="13.5" fill="#475569">role: <tspan fill="#0F172A">"Software Engineer"</tspan>,</text>
-      <text x="38" y="122" class="mono" font-size="13.5" fill="#475569">focus: <tspan fill="#0369A1">["AI Agents", "Backend"]</tspan>,</text>
-      <text x="38" y="148" class="mono" font-size="13.5" fill="#475569">core: <tspan fill="#4338CA">["Python", "C#", "React"]</tspan>,</text>
-      <text x="38" y="174" class="mono" font-size="13.5" fill="#475569">craft: <tspan fill="#0F172A">"Clean Systems A→Z"</tspan>,</text>
-      <text x="38" y="200" class="mono" font-size="13.5" fill="#475569">status: <tspan fill="#059669">"Shipping"</tspan><tspan class="blink-cursor" fill="#4F46E5">_</tspan></text>
-      <text x="22" y="220" class="mono" font-size="13.5" fill="#0284C7">};</text>
+      <text x="22" y="68" class="mono" font-size="13.5" fill="#4F46E5">const <tspan fill="#0F172A">belal</tspan> <tspan fill="#475569">=</tspan> <tspan fill="#0369A1">{</tspan></text>
+      <text x="38" y="96" class="mono" font-size="13.5" fill="#475569">founder: <tspan fill="#0F172A">"ezhealth.cloud"</tspan>,</text>
+      <text x="38" y="122" class="mono" font-size="13.5" fill="#475569">scale: <tspan fill="#0369A1">"Zero-Downtime • 7+ Svcs"</tspan>,</text>
+      <text x="38" y="148" class="mono" font-size="13.5" fill="#475569">impact: <tspan fill="#4338CA">"-80% Wait • 50% Faster"</tspan>,</text>
+      <text x="38" y="174" class="mono" font-size="13.5" fill="#475569">stack: <tspan fill="#0F172A">["Python", "C#", "React"]</tspan>,</text>
+      <text x="38" y="200" class="mono" font-size="13.5" fill="#475569">hire: <tspan fill="#047857">"belal-hassan.com"</tspan><tspan class="blink-cursor" fill="#4F46E5">_</tspan></text>
+      <text x="22" y="220" class="mono" font-size="13.5" fill="#0369A1">};</text>
     </g>
   </g>
 

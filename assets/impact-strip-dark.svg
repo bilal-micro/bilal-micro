@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-labelledby="impact-dark-title impact-dark-desc">
+  <title id="impact-dark-title">Verified Production Impact — 100+ Technical Articles, -80% Wait Confusion, 50% Faster Delivery, 8h to 15m Validation</title>
+  <desc id="impact-dark-desc">Dark mode 4-card proof strip highlighting 100+ technical articles on CoderRoad Blog and verified production outcomes across EZ Health, Intishar LLC, and SieraNet.</desc>
+  <defs>
+    <clipPath id="strip-clip">
+      <rect x="1" y="1" width="1198" height="126" rx="18" />
+    </clipPath>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="274" height="96" rx="14" />
+    </clipPath>
+    <linearGradient id="strip-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="accent-a" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="accent-b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <pattern id="strip-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.08" />
+    </pattern>
+  </defs>
+
+  <style>
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .dot-pulse { animation: softPulse 3.2s ease-in-out infinite; }
+    @keyframes softPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#strip-clip)">
+    <rect width="1200" height="128" fill="url(#strip-bg)" />
+    <rect width="1200" height="128" fill="url(#strip-grid)" />
+
+    <!-- Card 1: 100+ Articles -->
+    <g transform="translate(28, 16)">
+      <g clip-path="url(#card-clip)">
+        <rect width="274" height="96" fill="#0F172A" />
+        <rect x="0" y="0" width="274" height="3" fill="url(#accent-a)" />
+      </g>
+      <rect x="0.5" y="0.5" width="273" height="95" rx="14" fill="none" stroke="#334155" stroke-width="1" />
+      <circle cx="252" cy="24" r="3.5" fill="#34D399" class="dot-pulse" />
+      <text x="18" y="40" class="sans" font-size="29" font-weight="700" fill="#38BDF8" letter-spacing="-0.6">100+</text>
+      <text x="18" y="62" class="sans" font-size="13.5" font-weight="600" fill="#F8FAFC">Technical Articles</text>
+      <text x="18" y="82" class="mono" font-size="12" font-weight="500" fill="#94A3B8">CoderRoad • Engineering Blog</text>
+    </g>
+
+    <!-- Card 2: -80% -->
+    <g transform="translate(318, 16)">
+      <g clip-path="url(#card-clip)">
+        <rect width="274" height="96" fill="#0F172A" />
+        <rect x="0" y="0" width="274" height="3" fill="url(#accent-b)" />
+      </g>
+      <rect x="0.5" y="0.5" width="273" height="95" rx="14" fill="none" stroke="#334155" stroke-width="1" />
+      <circle cx="252" cy="24" r="3.5" fill="#818CF8" class="dot-pulse" />
+      <text x="18" y="40" class="sans" font-size="29" font-weight="700" fill="#818CF8" letter-spacing="-0.6">-80%</text>
+      <text x="18" y="62" class="sans" font-size="13.5" font-weight="600" fill="#F8FAFC">Wait-Time Confusion</text>
+      <text x="18" y="82" class="mono" font-size="12" font-weight="500" fill="#94A3B8">EZ Health • 7 Services &amp; WS</text>
+    </g>
+
+    <!-- Card 3: 50% -->
+    <g transform="translate(608, 16)">
+      <g clip-path="url(#card-clip)">
+        <rect width="274" height="96" fill="#0F172A" />
+        <rect x="0" y="0" width="274" height="3" fill="url(#accent-a)" />
+      </g>
+      <rect x="0.5" y="0.5" width="273" height="95" rx="14" fill="none" stroke="#334155" stroke-width="1" />
+      <circle cx="252" cy="24" r="3.5" fill="#34D399" class="dot-pulse" />
+      <text x="18" y="40" class="sans" font-size="29" font-weight="700" fill="#34D399" letter-spacing="-0.6">50%</text>
+      <text x="18" y="62" class="sans" font-size="13.5" font-weight="600" fill="#F8FAFC">Faster Product Delivery</text>
+      <text x="18" y="82" class="mono" font-size="12" font-weight="500" fill="#94A3B8">Intishar • Reusable Core Svcs</text>
+    </g>
+
+    <!-- Card 4: 8h → 15m -->
+    <g transform="translate(898, 16)">
+      <g clip-path="url(#card-clip)">
+        <rect width="274" height="96" fill="#0F172A" />
+        <rect x="0" y="0" width="274" height="3" fill="url(#accent-b)" />
+      </g>
+      <rect x="0.5" y="0.5" width="273" height="95" rx="14" fill="none" stroke="#334155" stroke-width="1" />
+      <circle cx="252" cy="24" r="3.5" fill="#38BDF8" class="dot-pulse" />
+      <text x="18" y="40" class="sans" font-size="29" font-weight="700" fill="#38BDF8" letter-spacing="-0.6">8h → 15m</text>
+      <text x="18" y="62" class="sans" font-size="13.5" font-weight="600" fill="#F8FAFC">SIP/VoIP Validation</text>
+      <text x="18" y="82" class="mono" font-size="12" font-weight="500" fill="#94A3B8">SieraNet • C# High-Concurrency</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="126" rx="18" fill="none" stroke="#334155" stroke-width="1.2" />
+</svg>
