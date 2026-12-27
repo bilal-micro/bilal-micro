@@ -86,3 +86,24 @@
 ### Needs Review
 - Decide whether to rewrite git history (e.g. `git filter-repo`) and force-push to purge the previously committed `CVS/*.pdf` files from remote history.
 - Preview `README.md` on GitHub Light/Dark to confirm the self-hosted badges render crisply on Camo and all preview/demo links resolve.
+
+---
+
+## Tunning-system-WPF Catalog Promotion (2026-12-27)
+
+### What Was Done
+- **Verified repository:** Confirmed `https://github.com/bilal-micro/Tunning-system-WPF` is public, non-archived, default branch `main`, and that `docs/flows` and `docs/assets/flow-simulation.svg` return `HTTP 200`; exact spelling is `Tunning-system-WPF` (double `n`).
+- **Updated `README.md`:** Added an 8th goal row under **Find What You're Looking For** and a **Desktop, Systems & Binary Tooling** card under **Open-Source Proof** documenting the offline-first 6-project WPF/MVVM prototype: XXE-hardened XML vendor-profile loader, DTC table decoding, parameterized `Sum`/`Xor`/`CRC` checksums, fail-closed patching, `DryRun`, atomic `.bak` writes, and 61 xUnit facts (zero OEM firmware bundled). `showcase/demo.html` was intentionally not linked.
+- **Updated `docs/PROJECT_CONTEXT.md`:** Added the flagship catalog row, visual preview row (`docs/assets/flow-simulation.svg`), and replaced the omission note with the promotion record. `google-account-orchestrator` remains excluded.
+- **Expanded Excalidraw map:** Added row 8 (`left_8`/`right_8` + bound labels and arrow) at `y=1001` and moved the footer to `y=1108`; updated `docs/flows/README.md` to 8 rows.
+
+### Changes Made
+- **Modified:** `README.md`
+- **Modified:** `docs/PROJECT_CONTEXT.md`
+- **Modified:** `docs/flows/01_repo_reference_map.excalidraw`
+- **Modified:** `docs/flows/README.md`
+- **Updated:** `EXECUTION_SUMMARY.md`
+
+### Needs Review
+- Low-severity licensing note from `Tunning-system-WPF/docs/PRE_PUBLISH_AUDIT.md`: confirm redistribution rights for `logo.jpg` and `Client.WPF/assets/*.png` at the source repo (non-blocking for linking the repo).
+- Open `docs/flows/01_repo_reference_map.excalidraw` in Excalidraw to confirm the new row renders cleanly.

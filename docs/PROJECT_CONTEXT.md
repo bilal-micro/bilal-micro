@@ -1,6 +1,6 @@
 # Project Context — `bilal-micro` GitHub Profile
 
-> Master context pack for the `bilal-micro` profile repository. It documents the profile README, adaptive SVG assets, self-hosted action badges, brand design system, verified public-repository catalog, and safe maintenance workflow. Last verified against `main` at `1f9f88d`; audited `2026-12-27`.
+> Master context pack for the `bilal-micro` profile repository. It documents the profile README, adaptive SVG assets, self-hosted action badges, brand design system, verified public-repository catalog, and safe maintenance workflow. Last verified against `main` at `8b7b1f1`; audited `2026-12-27` (`Tunning-system-WPF` promoted to the public catalog on `2026-12-27`).
 
 ---
 
@@ -78,6 +78,7 @@ The following repositories were verified through the GitHub API (`HTTP 200`, `ar
 | Web scraping, ETL & resilient data pipelines | [`bilal-micro/LeadForge`](https://github.com/bilal-micro/LeadForge) | Plugin scraper architecture (`BaseScraper`); Google Maps and marketplace/directory harvesting; anti-block HTTP core with rate limiting, backoff, UA rotation, proxy support; deterministic dedupe; atomic checkpoints; JSON/JSONL/CSV/HMAC webhook exporters; `showcase/` | Python, Playwright, CLI, Chrome Extension |
 | High-concurrency VoIP & C#/.NET architecture | [`bilal-micro/SIP-Handler`](https://github.com/bilal-micro/SIP-Handler) | Multi-threaded Windows WPF/MVVM workbench; bulk SIP account verification; concurrent outbound dialing; automated call transfers; event-chained Ozeki SDK orchestration; `docs/flows/` + `showcase/` | C#, .NET Framework, WPF, MVVM, Ozeki SDK |
 | Zero-server desktop apps & cloud workflow automation | [`bilal-micro/branch-report-hub`](https://github.com/bilal-micro/branch-report-hub) | WPF desktop client; Firebase Realtime Database + Storage for lab accounts and monthly `.xlsx` reports; Google Drive API v3 upload + permissions; Gmail API v1 distribution; no custom backend; `docs/flows/` + `showcase/` | C#, .NET, WPF, Firebase, Google APIs |
+| Binary parsing, XML profiles & fail-closed patching | [`bilal-micro/Tunning-system-WPF`](https://github.com/bilal-micro/Tunning-system-WPF) | Offline-first 6-project layered WPF/MVVM + .NET solution; XXE-hardened XML vendor-profile loader; DTC table decoding; parameterized `Sum`/`Xor`/`CRC` checksums; fail-closed binary patching with `DryRun` and atomic `.bak` writes; 61 xUnit facts; CI on `windows-latest`; `docs/flows/` + `docs/assets/`; zero OEM firmware bundled | C#, .NET, WPF, MVVM, xUnit |
 | Linux automation, shell tooling & DevOps | [`bilal-micro/UbuntuCustomization`](https://github.com/bilal-micro/UbuntuCustomization) | Interactive Bash `theme-switcher.sh`; 8 palettes; selective shell/tmux/starship/terminal/editor/bar/GTK/MOTD theming; timestamped backups and rollback; Verity assistant helper | Bash, Python, Linux, SSH |
 | Enterprise API docs & messaging integrations | [`bilal-micro/WHSender-API-Docs`](https://github.com/bilal-micro/WHSender-API-Docs) | Public REST reference for WhatsApp automation endpoints: send, send-url, pause/resume queue controls | REST API documentation |
 
@@ -92,6 +93,9 @@ All links below returned `HTTP 200` during the `2026-12-27` audit. `README.md` l
 | `LeadForge` | `https://github.com/bilal-micro/LeadForge/blob/main/showcase/demo.svg` | `https://belal-hassan.com/demos/scraper-pipeline` |
 | `SIP-Handler` | `https://github.com/bilal-micro/SIP-Handler/blob/main/showcase/architecture-flow.svg` | — |
 | `branch-report-hub` | `https://github.com/bilal-micro/branch-report-hub/blob/main/showcase/simulation.svg` | — |
+| `Tunning-system-WPF` | `https://github.com/bilal-micro/Tunning-system-WPF/blob/main/docs/assets/flow-simulation.svg` | — |
+
+`Tunning-system-WPF` links its **Visual Preview** to `docs/assets/flow-simulation.svg`; its pre-rewrite `showcase/demo.html` is intentionally not linked.
 
 ### Secondary public repositories
 
@@ -104,7 +108,7 @@ All links below returned `HTTP 200` during the `2026-12-27` audit. `README.md` l
 ### Exclusions, removals and security notes
 
 - **`google-account-orchestrator`** is intentionally omitted from [`README.md`](../README.md) (`Q1` decision): do not feature a GoLogin/browser-account bot on the executive profile, and its repository README warning remains a security concern.
-- **`Tunning-system-WPF`** is omitted until the repository is made public; `File Express` remains the WPF/C# production case study.
+- **`Tunning-system-WPF`** was promoted from exclusion to the public catalog on `2026-12-27` after its pre-publish audit confirmed the repository is public, OEM firmware dumps and build artifacts were purged from git history, and no secrets remain; the low-severity icon/logo redistribution check remains tracked in its `docs/PRE_PUBLISH_AUDIT.md`. `File Express` remains the WPF/C# production case study.
 - **`CVS/`** contains private CV exports and personal contact data. It is now untracked from the git index (`git rm -r --cached CVS/`) and ignored via `.gitignore`, while local PDFs stay on disk. **History caveat:** the 20 PDFs were previously committed (`1f9f88d`) and remain in git history until a separate history rewrite (e.g. `git filter-repo`) and force-push are approved.
 - **Removed `GitHub Followers` hero badge** and the **entire `## 📊 GitHub Analytics` section** (`Q2` decision): both duplicated navigation or relied on timing-out/blocked embed providers (`streak-stats.demolab.com`, `github-profile-summary-cards.vercel.app`).
 - **Messaging alignment (`Q3`):** Every reliability claim in `README.md` and `assets/footer-{dark,light}.svg` now uses `Zero-Downtime`; zero `99.9%` claims remain.

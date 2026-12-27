@@ -100,6 +100,7 @@
 | **Web scraping, ETL &amp; resilient data pipelines** | Plugin scraper architecture, retry/backoff + anti-block core, deterministic dedupe, atomic checkpoints, and JSON/JSONL/CSV/webhook exporters | **[LeadForge](https://github.com/bilal-micro/LeadForge)** |
 | **High-concurrency VoIP &amp; C#/.NET architecture** | Multi-threaded WPF/MVVM SIP verification, concurrent outbound dialing, and event-chained call + transfer orchestration | **[SIP-Handler](https://github.com/bilal-micro/SIP-Handler)** |
 | **Zero-server desktop apps &amp; cloud workflow automation** | WPF client + Firebase RTDB/Storage, Google Drive batch upload, and Gmail distribution with no custom backend | **[branch-report-hub](https://github.com/bilal-micro/branch-report-hub)** |
+| **Binary parsing, XML profiles &amp; fail-closed patching** | Layered 6-project WPF/MVVM + .NET solution: XXE-hardened XML profile loader, DTC table decoding, parameterized `Sum`/`Xor`/`CRC` checksums, and atomic `.bak` writes | **[Tunning-system-WPF](https://github.com/bilal-micro/Tunning-system-WPF)** |
 | **Linux automation, shell tooling &amp; DevOps** | Interactive Bash theming across shell, tmux, editors, GTK desktop, and SSH banners with backups + rollback | **[UbuntuCustomization](https://github.com/bilal-micro/UbuntuCustomization)** |
 | **Enterprise API docs &amp; messaging integrations** | Public REST reference for WhatsApp automation: send, send-url, and message-queue controls | **[WHSender-API-Docs](https://github.com/bilal-micro/WHSender-API-Docs)** |
 
@@ -107,7 +108,7 @@
 
 ## 🚀 Open-Source Proof
 
-*Most of my enterprise systems live under NDA—these public repositories show how I structure AI agents, bilingual search, scraping pipelines, Linux automation, and .NET desktop architecture in the open.*
+*Most of my enterprise systems live under NDA—these public repositories show how I structure AI agents, bilingual search, scraping pipelines, binary tooling, Linux automation, and .NET desktop architecture in the open.*
 
 ### AI &amp; Data Systems
 
@@ -123,6 +124,7 @@
 | :--- | :--- | :--- |
 | **[SIP-Handler](https://github.com/bilal-micro/SIP-Handler)** | Multi-threaded Windows WPF/MVVM workbench for bulk SIP verification, concurrent outbound dialing, and automated call transfers on Ozeki SDK. [Diagrams](https://github.com/bilal-micro/SIP-Handler/tree/main/docs/flows) · [Visual Preview](https://github.com/bilal-micro/SIP-Handler/blob/main/showcase/architecture-flow.svg) | `C#` `.NET` `WPF` `MVVM` |
 | **[branch-report-hub](https://github.com/bilal-micro/branch-report-hub)** | Zero-server WPF workspace syncing monthly branch Excel reports through Firebase RTDB + Storage, then distributing finalized workbooks via Google Drive + Gmail. [Diagrams](https://github.com/bilal-micro/branch-report-hub/tree/main/docs/flows) · [Visual Preview](https://github.com/bilal-micro/branch-report-hub/blob/main/showcase/simulation.svg) | `C#` `.NET` `WPF` `Firebase` `Google APIs` |
+| **[Tunning-system-WPF](https://github.com/bilal-micro/Tunning-system-WPF)** | Offline-first 6-project automotive ECU calibration prototype: MaterialDesign WPF DTC Viewer, XXE-hardened XML vendor-profile engine, fail-closed binary patching with `Sum`/`Xor`/`CRC` checksums, `DryRun`, atomic `.bak` writes, and 61 xUnit tests (CI on `windows-latest`; zero OEM firmware bundled). [Diagrams](https://github.com/bilal-micro/Tunning-system-WPF/tree/main/docs/flows) · [Visual Preview](https://github.com/bilal-micro/Tunning-system-WPF/blob/main/docs/assets/flow-simulation.svg) | `C#` `.NET` `WPF` `MVVM` `xUnit` |
 
 ### Automation, Infra &amp; Docs
 
