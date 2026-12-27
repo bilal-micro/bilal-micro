@@ -82,7 +82,7 @@
 | System &amp; Role | The Challenge → Architecture Delivered | Verified Business Outcome | Core Stack |
 | :--- | :--- | :--- | :--- |
 | **[EZ Health Platform](https://ezhealth.cloud)**<br>*Founder &amp; Backend Architect*<br>`2025 – Present` | Clinics needed unified booking, billing, imaging, and live queues with strict KSA compliance → Architected **7 microservices** with HMAC auth, **ZATCA Phase 2** invoicing, and WebSocket live queues. | **-80% patient wait-time confusion** across thousands of monthly visits; live production SaaS. | `Python` `Django` `React` `React Native` `PostgreSQL` `Redis` `Celery` `Docker` |
-| **Target Platform (WhSender)**<br>*Senior Backend &amp; System Architect*<br>`2023 – 2025` | Enterprise WhatsApp automation needed zero-downtime scale and visual AI flows → Built **6+ microservices**, **Nginx + Lua** failover, a **50+ node AI/NLP flow builder**, and led **Meta Tech Partner** certification. | **Zero-downtime production failover** and official **Meta Tech Partner** enterprise readiness. | `Python` `Django` `RabbitMQ` `Celery` `Redis` `Nginx/Lua` `PostgreSQL` `Meta API` |
+| **Target Platform (WhSender)**<br>*Senior Backend &amp; System Architect*<br>`2023 – 2026` | Enterprise WhatsApp automation needed zero-downtime scale and visual AI flows → Built **6+ microservices**, **Nginx + Lua** failover, a **50+ node AI/NLP flow builder**, and led **Meta Tech Partner** certification. | **Zero-downtime production failover** and official **Meta Tech Partner** enterprise readiness. | `Python` `Django` `Celery` `Dual-Redis` `PgBouncer` `Nginx/Lua` `PostgreSQL` `Meta API` |
 | **Intishar LLC**<br>*Backend Dev &amp; Technical Lead*<br>`2024 – 2025` | Multiple B2B products duplicated core infrastructure and needed regional ERP compliance → Led **3–5 engineers**; built reusable Chat/Notifications/Payments services, an **8-module multi-tenant B2B ERP** (UAE/KSA), and vendor ETL pipelines. | **50% faster** delivery across new products with UAE/KSA ZATCA compliance. | `Python` `Django/DRF` `React` `PostgreSQL` `Docker` `JWT/OAuth` `ZATCA API` |
 | **File Express**<br>*Software Engineer (Contract)*<br>`2021 – 2023` | Automotive diagnostics software needed secure remote sharing and monetization → Built 2 B2B SaaS platforms, binary-analysis ECU tuning map generator, **TLS 1.2 MITM proxy**, and C#/WPF subscription clients. | Protected proprietary workflows and enabled recurring B2B remote access. | `C#` `.NET/WPF` `Python` `Flask` `Django` `MySQL` `TLS 1.2` `VPN` |
 | **SieraNet (ISP)**<br>*Software Engineer (Contract)*<br>`2021 – 2022` | Manual SIP/VoIP account testing consumed full engineering workdays → Engineered a high-concurrency C#/WPF validation platform (Ozeki SDK + thread pooling + MVVM). | Cut validation from **8 hours to 15 minutes** per batch. | `C#` `WPF` `MVVM` `Ozeki SDK` `SIP/VoIP` |
@@ -99,7 +99,7 @@
 | **Multi-tenant Healthcare ERP, Offline Sync &amp; Double-Entry Ledger** | Zero-trust edge gateway, 7 domain services, offline-first SQLite FIFO sync, row-locked ledger, and WebSocket channels | **[ez-health-architecture-showcase](https://github.com/bilal-micro/ez-health-architecture-showcase)** |
 | **High-Scale Multi-Tenant Messaging &amp; Dual-Redis/PgBouncer Architecture** | Meta Cloud API + Go session bridge, dual-Redis isolation, PgBouncer pooling, isolated Celery queues, and visual chatbot flows | **[WHSender-Showcase](https://github.com/bilal-micro/WHSender-Showcase)** |
 | **Multi-agent AI &amp; LLM pipelines** | Human-in-the-loop LaTeX CV optimization, hybrid fuzzy + LLM gap analysis, strict scoring gates, and encrypted BYOK model routing | **[CVCustomizerAgents](https://github.com/bilal-micro/CVCustomizerAgents)** |
-| **Semantic search, NLP &amp; bilingual retrieval (EN/AR)** | 384-dim `multilingual-e5-small` retrieval, PostgreSQL price filters, vector sync, and a lexical recall benchmark | **[hybrid-vector-search-engine](https://github.com/bilal-micro/hybrid-vector-search-engine)** |
+| **Semantic search, NLP &amp; bilingual retrieval (EN/AR)** | 384-dim `multilingual-e5-small` retrieval, `pgvector` HNSW indexing, PostgreSQL price filters, vector sync, and a lexical recall benchmark | **[hybrid-vector-search-engine](https://github.com/bilal-micro/hybrid-vector-search-engine)** |
 | **Web scraping, ETL &amp; resilient data pipelines** | Plugin scraper discovery, retry/backoff + anti-block core, multi-key dedupe, atomic checkpoints, and JSON/JSONL/CSV/HMAC webhook export | **[LeadForge](https://github.com/bilal-micro/LeadForge)** |
 | **Automotive/ECU Binary Parsing (ISO 15031-6) &amp; C#/.NET MVVM** | 6-project WPF/MVVM solution, XXE-hardened XML profiles, DTC table decoding, fail-closed binary patching, and 61 xUnit facts | **[Tunning-system-WPF](https://github.com/bilal-micro/Tunning-system-WPF)** |
 | **High-concurrency VoIP &amp; C#/.NET architecture** | Bulk SIP registration, concurrent outbound dialing, Attended/Blind transfers, and lock-guarded logging via Ozeki SDK | **[SIP-Handler](https://github.com/bilal-micro/SIP-Handler)** |
@@ -125,7 +125,7 @@
 | Repository | Architecture &amp; Outcome | Stack |
 | :--- | :--- | :--- |
 | **[CVCustomizerAgents](https://github.com/bilal-micro/CVCustomizerAgents)** | Human-in-the-loop multi-agent LaTeX CV optimizer on Django 6 + React 19: ATS keyword extraction, deterministic fuzzy + LLM gap matching, HITL Skill Translation, strict scoring gates, and Fernet-encrypted BYOK OpenRouter routing. [Diagrams](https://github.com/bilal-micro/CVCustomizerAgents/tree/main/docs/flows) · [Visual Preview](https://github.com/bilal-micro/CVCustomizerAgents/blob/main/showcase/demo.svg) | `Python` `Django` `DRF` `React` `SQLite` `Docker` |
-| **[hybrid-vector-search-engine](https://github.com/bilal-micro/hybrid-vector-search-engine)** | DRF + SentenceTransformers bilingual (EN/AR) search: 384-dim `multilingual-e5-small` retrieval, PostgreSQL relational price filtering, `transaction.on_commit` vector sync, in-memory NumPy flat-file vector store (pgvector/FAISS upgrade path), and a side-by-side lexical recall benchmark. [Diagrams](https://github.com/bilal-micro/hybrid-vector-search-engine/tree/main/docs/flows) · [Visual Preview](https://github.com/bilal-micro/hybrid-vector-search-engine/blob/main/showcase/architecture-simulation.svg) | `Python` `DRF` `SentenceTransformers` `PostgreSQL` `Docker` |
+| **[hybrid-vector-search-engine](https://github.com/bilal-micro/hybrid-vector-search-engine)** | DRF + SentenceTransformers bilingual (EN/AR) search: 384-dim `multilingual-e5-small` retrieval, `pgvector` HNSW indexing, PostgreSQL relational price filtering, `transaction.on_commit` vector sync, and a side-by-side lexical recall benchmark. [Diagrams](https://github.com/bilal-micro/hybrid-vector-search-engine/tree/main/docs/flows) · [Visual Preview](https://github.com/bilal-micro/hybrid-vector-search-engine/blob/main/showcase/architecture-simulation.svg) | `Python` `DRF` `SentenceTransformers` `PostgreSQL` `pgvector` `Docker` |
 | **[LeadForge](https://github.com/bilal-micro/LeadForge)** | Plugin-based scraping suite for business directories, Google Maps, marketplaces, and e-commerce tables: auto-discovered `BaseScraper` plugins, anti-block retries/backoff, multi-key dedupe, atomic checkpoint/resume, and JSON/JSONL/CSV/HMAC webhook export. [Live Demo](https://belal-hassan.com/demos/scraper-pipeline) · [Visual Preview](https://github.com/bilal-micro/LeadForge/blob/main/showcase/demo.svg) | `Python` `Playwright` `CLI` `Chrome Extension` |
 
 ### Desktop, Systems &amp; Binary Tooling
@@ -156,9 +156,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,django,flask,cs,dotnet,nodejs,react,ts,postgres,redis,mysql,rabbitmq,docker,nginx,linux,git&amp;perline=8&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,django,flask,cs,dotnet,nodejs,react,ts,postgres,redis,mysql,rabbitmq,docker,nginx,linux,git&amp;perline=8&amp;theme=light">
-    <img alt="Core stack: Python, Django, Flask, C#, .NET, Node.js, React, TypeScript, PostgreSQL, Redis, MySQL, RabbitMQ, Docker, Nginx, Linux, and Git" src="https://skillicons.dev/icons?i=py,django,flask,cs,dotnet,nodejs,react,ts,postgres,redis,mysql,rabbitmq,docker,nginx,linux,git&amp;perline=8&amp;theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,django,flask,go,fastapi,cs,dotnet,nodejs,react,ts,postgres,redis,mysql,rabbitmq,docker,nginx,linux,git&amp;perline=9&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,django,flask,go,fastapi,cs,dotnet,nodejs,react,ts,postgres,redis,mysql,rabbitmq,docker,nginx,linux,git&amp;perline=9&amp;theme=light">
+    <img alt="Core stack: Python, Django, Flask, Go, FastAPI, C#, .NET, Node.js, React, TypeScript, PostgreSQL, Redis, MySQL, RabbitMQ, Docker, Nginx, Linux, and Git" src="https://skillicons.dev/icons?i=py,django,flask,go,fastapi,cs,dotnet,nodejs,react,ts,postgres,redis,mysql,rabbitmq,docker,nginx,linux,git&amp;perline=9&amp;theme=light">
   </picture>
 </p>
 
@@ -166,11 +166,11 @@
   <summary><strong>Explore full stack, architecture specialties &amp; education</strong></summary>
   <br>
 
-  - **Backend &amp; Architecture:** `Python (Django, DRF, Flask)` · `C# (.NET)` · `Node.js` · `Microservices` · `Clean Architecture` · `API Gateways` · `Multi-Tenancy` · `RBAC`
-  - **Data, Messaging &amp; Real-Time:** `PostgreSQL` · `Redis` · `MySQL` · `SQLite` · `RabbitMQ` · `Celery` · `WebSockets` · `ETL &amp; Web Crawling`
+  - **Backend &amp; Architecture:** `Python (Django, DRF, FastAPI, Flask)` · `Go` · `C# (.NET)` · `Node.js` · `Microservices` · `Clean Architecture` · `API Gateways` · `Multi-Tenancy` · `RBAC`
+  - **Data, Messaging &amp; Real-Time:** `PostgreSQL` · `PgBouncer` · `Redis` · `MySQL` · `SQLite` · `RabbitMQ` · `Celery` · `WebSockets` · `ETL & Web Crawling`
   - **Frontend &amp; Desktop:** `React` · `React Native` · `TypeScript` · `JavaScript` · `RTL/LTR UI` · `WPF (MVVM)`
   - **DevOps, Security &amp; SRE:** `Docker` · `Nginx (Lua)` · `Linux / SSH` · `CI/CD` · `Zero-Downtime Deployments` · `HMAC / JWT / OAuth` · `TLS 1.2`
-  - **AI &amp; Compliance:** `LLM Integration` · `AI Agents` · `Vector Search (NLP)` · `ZATCA Phase 2 Invoicing` · `Meta Business API` · `Stripe / PayPal`
+  - **AI &amp; Compliance:** `LLM Integration` · `AI Agents` · `MCP` · `Vector Search (NLP)` · `ZATCA Phase 2 Invoicing` · `Meta Business API` · `Stripe / PayPal`
   - **Education &amp; Languages:** **B.Sc. in Computer Science**, Faculty of Computers &amp; Information, Luxor University • **Arabic** (Native) · **English** (Professional Working Proficiency)
 </details>
 
