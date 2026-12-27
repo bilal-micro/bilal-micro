@@ -27,3 +27,33 @@
 ## Needs Review
 - **Privacy Reminder:** Keep `CVS/` private and unstaged/excluded before pushing `bilal-micro` to GitHub (git status currently shows `CVS/*.pdf` staged from an earlier step; unstage or remove `CVS/` before committing/pushing so personal phone numbers are never published).
 - Preview `README.md` in GitHub Light and Dark modes to visually confirm the 4 adaptive SVG pairs and resume Stage 2 in the Marketing chat.
+
+---
+
+## Public Repo Reference Navigator & Documentary Pack (2026-12-27)
+
+### What Was Done
+- **Verified public repositories:** Confirmed canonical GitHub URLs, default branches, and public README/tree contents for `CVCustomizerAgents`, `hybrid-vector-search-engine`, `LeadForge`, `SIP-Handler`, `branch-report-hub`, `UbuntuCustomization`, `WHSender-API-Docs`, and secondary repos (`USSD-APP`, `robot-car-nodemcu`, `LeetCode`).
+- **Upgraded `README.md`:**
+  - Added `## 🔎 Find What You're Looking For` with 7 goal → strength → repository rows.
+  - Updated quick anchor navigation with the exact GFM slug `#-find-what-youre-looking-for`.
+  - Replaced renamed repository links with canonical URLs (`CVCustomizerAgents`, `hybrid-vector-search-engine`, `branch-report-hub`).
+  - Added `LeadForge` and linked verified `docs/flows/` and `showcase/` paths inside relevant repos.
+  - Added a collapsible `<details>` block for secondary public repositories.
+  - Omitted `google-account-orchestrator` from the public profile pending credential-history remediation.
+- **Created Documentary context pack:** Added `docs/PROJECT_CONTEXT.md` covering repo structure, design-system references, verified catalog, canonical link migration map, exclusion notes, and maintenance workflow.
+- **Created Excalidraw v2 reference map:** Added `docs/flows/01_repo_reference_map.excalidraw` and `docs/flows/README.md` with bound labels, bound arrows, layer palette, and validation instructions.
+- **Created Documentary plan:** Added `Plans/Documentary/2026-12-27_18_04_TODO_PLAN.md`.
+
+### Changes Made
+- **Created:** `Plans/Documentary/2026-12-27_18_04_TODO_PLAN.md`
+- **Modified:** `README.md`
+- **Created:** `docs/PROJECT_CONTEXT.md`
+- **Created:** `docs/flows/01_repo_reference_map.excalidraw`
+- **Created:** `docs/flows/README.md`
+- **Updated:** `EXECUTION_SUMMARY.md`
+
+### Needs Review
+- Preview `README.md` on GitHub Light/Dark and mobile width to confirm the new reference table wraps cleanly.
+- Open `docs/flows/01_repo_reference_map.excalidraw` in Excalidraw and confirm the bound labels render as expected.
+- Revisit `google-account-orchestrator` only after its repository history is verified clean; keep `CVS/` private.

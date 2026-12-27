@@ -39,6 +39,7 @@
   <a href="#-verified-production-impact">Impact</a> &nbsp;•&nbsp;
   <a href="#-how-i-help">How I Help</a> &nbsp;•&nbsp;
   <a href="#-production-case-studies">Case Studies</a> &nbsp;•&nbsp;
+  <a href="#-find-what-youre-looking-for">Find a Repo</a> &nbsp;•&nbsp;
   <a href="#-open-source-proof">Open Source</a> &nbsp;•&nbsp;
   <a href="#-tech-stack">Stack</a> &nbsp;•&nbsp;
   <a href="#-work-with-me">Work With Me</a>
@@ -91,17 +92,45 @@
 
 ---
 
+## 🔎 Find What You're Looking For
+
+*Pick the goal you want to inspect—each row routes straight to a verified public repo that proves the skill in working code.*
+
+| If you want to see… | What I'm good at | Go to |
+| :--- | :--- | :--- |
+| **Multi-agent AI &amp; LLM pipelines** | Human-in-the-loop LaTeX CV optimization, hybrid fuzzy + LLM gap analysis, strict scoring gates, and BYOK model routing | **[CVCustomizerAgents](https://github.com/bilal-micro/CVCustomizerAgents)** |
+| **Semantic search, NLP &amp; bilingual retrieval (EN/AR)** | 384-dim SentenceTransformers retrieval (`intfloat/multilingual-e5-small`), PostgreSQL price filters, vector sync, and a lexical benchmark | **[hybrid-vector-search-engine](https://github.com/bilal-micro/hybrid-vector-search-engine)** |
+| **Web scraping, ETL &amp; resilient data pipelines** | Plugin scraper architecture, retry/backoff + anti-block core, deterministic dedupe, atomic checkpoints, and JSON/JSONL/CSV/webhook exporters | **[LeadForge](https://github.com/bilal-micro/LeadForge)** |
+| **High-concurrency VoIP &amp; C#/.NET architecture** | Multi-threaded WPF/MVVM SIP verification, concurrent outbound dialing, and event-chained call + transfer orchestration | **[SIP-Handler](https://github.com/bilal-micro/SIP-Handler)** |
+| **Zero-server desktop apps &amp; cloud workflow automation** | WPF client + Firebase RTDB/Storage, Google Drive batch upload, and Gmail distribution with no custom backend | **[branch-report-hub](https://github.com/bilal-micro/branch-report-hub)** |
+| **Linux automation, shell tooling &amp; DevOps** | Interactive Bash theming across shell, tmux, editors, GTK desktop, and SSH banners with backups + rollback | **[UbuntuCustomization](https://github.com/bilal-micro/UbuntuCustomization)** |
+| **Enterprise API docs &amp; messaging integrations** | Public REST reference for WhatsApp automation: send, send-url, and message-queue controls | **[WHSender-API-Docs](https://github.com/bilal-micro/WHSender-API-Docs)** |
+
+---
+
 ## 🚀 Open-Source Proof
 
-*Most of my enterprise systems live under NDA—these public repositories show how I structure AI agents, NLP search, Linux automation, and .NET desktop architecture in the open.*
+*Most of my enterprise systems live under NDA—these public repositories show how I structure AI agents, bilingual search, scraping pipelines, Linux automation, and .NET desktop architecture in the open.*
 
 | Repository | Architecture &amp; Outcome | Stack |
 | :--- | :--- | :--- |
-| **[CV-Customizer-Agents](https://github.com/bilal-micro/CV-Customizer-Agents)** | Multi-agent ATS optimization platform that analyzes job requirements and iteratively tailors resumes with containerized full-stack delivery. | `Python` `Django` `React` `Docker` |
-| **[SearchEngine-NLP](https://github.com/bilal-micro/SearchEngine-NLP)** | Natural language search engine pairing an automated indexing/database builder with a containerized Django query layer. | `Python` `Django` `NLP` `Docker` |
-| **[UbuntuCustomization](https://github.com/bilal-micro/UbuntuCustomization)** | Interactive Bash automation suite (`theme-switcher.sh`) unifying shell, prompt, editors, GTK desktop, and SSH banners across 8 palettes. | `Bash` `Python` `Linux` `SSH` |
-| **[SIP-Handler](https://github.com/bilal-micro/SIP-Handler)** | Clean MVVM desktop utility for managing SIP accounts and VoIP user-agent workflows reliably on .NET. | `C#` `.NET` `WPF` `MVVM` |
-| **[File-Sharing](https://github.com/bilal-micro/File-Sharing)** | Enterprise shared-folder provisioning and management desktop utility engineered on .NET. | `C#` `.NET` `Desktop` |
+| **[CVCustomizerAgents](https://github.com/bilal-micro/CVCustomizerAgents)** | Human-in-the-loop multi-agent LaTeX CV optimizer with ATS keyword extraction, deterministic fuzzy + LLM gap analysis, strict scoring gates, and BYOK model routing. [Flow diagrams](https://github.com/bilal-micro/CVCustomizerAgents/tree/main/docs/flows) | `Python` `Django` `DRF` `React` `SQLite` `Docker` |
+| **[hybrid-vector-search-engine](https://github.com/bilal-micro/hybrid-vector-search-engine)** | DRF + SentenceTransformers bilingual search: 384-dim dense retrieval, PostgreSQL relational price filtering, `transaction.on_commit` vector sync, and a side-by-side lexical benchmark. [Diagrams](https://github.com/bilal-micro/hybrid-vector-search-engine/tree/main/docs/flows) · [Simulator](https://github.com/bilal-micro/hybrid-vector-search-engine/tree/main/showcase) | `Python` `DRF` `SentenceTransformers` `PostgreSQL` `Docker` |
+| **[LeadForge](https://github.com/bilal-micro/LeadForge)** | Plugin-based scraping suite for business directories, Google Maps, marketplaces, and e-commerce tables: anti-block HTTP core, dedupe, checkpoint/resume, and JSONL/CSV/HMAC webhook export. [Simulator](https://github.com/bilal-micro/LeadForge/tree/main/showcase) | `Python` `Playwright` `CLI` `Chrome Extension` |
+| **[SIP-Handler](https://github.com/bilal-micro/SIP-Handler)** | Multi-threaded Windows WPF/MVVM workbench for bulk SIP verification, concurrent outbound dialing, and automated call transfers on Ozeki SDK. [Diagrams](https://github.com/bilal-micro/SIP-Handler/tree/main/docs/flows) · [Simulator](https://github.com/bilal-micro/SIP-Handler/tree/main/showcase) | `C#` `.NET` `WPF` `MVVM` |
+| **[branch-report-hub](https://github.com/bilal-micro/branch-report-hub)** | Zero-server WPF workspace syncing monthly branch Excel reports through Firebase RTDB + Storage, then distributing finalized workbooks via Google Drive + Gmail. [Diagrams](https://github.com/bilal-micro/branch-report-hub/tree/main/docs/flows) · [Simulator](https://github.com/bilal-micro/branch-report-hub/tree/main/showcase) | `C#` `.NET` `WPF` `Firebase` `Google APIs` |
+| **[UbuntuCustomization](https://github.com/bilal-micro/UbuntuCustomization)** | Interactive Bash suite (`theme-switcher.sh`) applying 8 palettes across shell, tmux, starship, terminal, editors, bars, GTK desktop, and SSH MOTD with safe backups + rollback. | `Bash` `Python` `Linux` `SSH` |
+
+<details>
+  <summary><strong>More public repos (docs, older experiments &amp; practice)</strong></summary>
+  <br>
+
+  - **[WHSender-API-Docs](https://github.com/bilal-micro/WHSender-API-Docs)** — Public REST reference for WhSender WhatsApp automation endpoints (send, send-url, pause/resume queues).
+  - **[USSD-APP](https://github.com/bilal-micro/USSD-APP)** — Java / Android / SQLite USSD automation for bulk Vodafone Cash transfers.
+  - **[robot-car-nodemcu](https://github.com/bilal-micro/robot-car-nodemcu)** — Python / NodeMCU IoT robot car controlled over TCP/IP and WebSocket.
+  - **[LeetCode](https://github.com/bilal-micro/LeetCode)** — C# algorithms and data-structure practice.
+
+</details>
 
 ---
 
