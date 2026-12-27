@@ -1,6 +1,6 @@
 # Project Context — `bilal-micro` GitHub Profile
 
-> Master context pack for the `bilal-micro` profile repository. It documents the profile README, adaptive SVG assets, self-hosted action badges, brand design system, verified public-repository catalog, and safe maintenance workflow. Last verified against `main` at `8b7b1f1`; audited `2026-12-27` (`Tunning-system-WPF` promoted to the public catalog on `2026-12-27`).
+> Master context pack for the `bilal-micro` profile repository. It documents the profile README, adaptive SVG assets, self-hosted action badges, brand design system, verified public-repository catalog, and safe maintenance workflow. Last verified against `main` at `413aa04`; audited `2026-12-28` (three Architecture Showcases published, dead/private links removed).
 
 ---
 
@@ -35,7 +35,7 @@ Primary audience journeys:
 | [`docs/flows/README.md`](flows/README.md) | Diagram index | File purpose, open instructions, source references |
 | [`assets/`](../assets/) | Bespoke Light/Dark SVG pairs | Hero, impact strip, capabilities grid, conversion footer |
 | [`assets/badges/`](../assets/badges/) | Self-hosted action badges | Portfolio, Email, EZ Health, LinkedIn pure SVG badges |
-| [`Plans/Documentary/`](../Plans/Documentary/) | Documentary plans | `2026-12-27_18_04_TODO_PLAN.md` for this repo-navigator update |
+| [`Plans/Documentary/`](../Plans/Documentary/) | Documentary plans | `2026-12-27_18_04_TODO_PLAN.md` (navigator) and `2026-12-28_00_21_TODO_PLAN.md` (live public-repo sync) |
 | [`EXECUTION_SUMMARY.md`](../EXECUTION_SUMMARY.md) | Change record | Implementation summaries and validation notes |
 | [`.gitignore`](../.gitignore) | Git hygiene | Prevents `CVS/`, `.DS_Store`, and `*.tmp` from being tracked |
 | `CVS/` | Private CV exports | Untracked from the git index (local files kept); must remain unpublished; prior history may still contain the PDFs until rewritten |
@@ -69,50 +69,63 @@ Pure GitHub-safe SVGs (`height="28"`, `rx="6"`, inline vector icon, uppercase la
 
 The following repositories were verified through the GitHub API (`HTTP 200`, `archived=false`, default branch `main`) and through their public README/tree contents at documentation time.
 
-### Flagship repositories
+### Architecture & System Design Showcases
+
+These documentation-only mirrors publish the architecture, ADRs, flows, sanitized contracts, and animated Light/Dark demos for private production systems.
 
 | Goal / What visitors want to see | Repository | Verified architecture proof | Primary stack |
 | :--- | :--- | :--- | :--- |
-| Multi-agent AI & LLM pipelines | [`bilal-micro/CVCustomizerAgents`](https://github.com/bilal-micro/CVCustomizerAgents) | Human-in-the-loop multi-agent LaTeX CV optimization; ATS keyword extraction; deterministic fuzzy + LLM gap analysis; strict scoring gates; BYOK OpenRouter routing; SQLite state; thread-based workers; `docs/flows/` + `showcase/` | Python, Django, DRF, React, TypeScript, SQLite, Docker |
-| Semantic search, NLP & bilingual retrieval (EN/AR) | [`bilal-micro/hybrid-vector-search-engine`](https://github.com/bilal-micro/hybrid-vector-search-engine) | Django REST Framework + `intfloat/multilingual-e5-small` 384-dim dense retrieval; PostgreSQL relational price filtering; `transaction.on_commit` vector sync; side-by-side SQL lexical benchmark; `docs/flows/` + `showcase/` | Python, DRF, SentenceTransformers, PostgreSQL, Redis/Celery wiring, Docker |
-| Web scraping, ETL & resilient data pipelines | [`bilal-micro/LeadForge`](https://github.com/bilal-micro/LeadForge) | Plugin scraper architecture (`BaseScraper`); Google Maps and marketplace/directory harvesting; anti-block HTTP core with rate limiting, backoff, UA rotation, proxy support; deterministic dedupe; atomic checkpoints; JSON/JSONL/CSV/HMAC webhook exporters; `showcase/` | Python, Playwright, CLI, Chrome Extension |
-| High-concurrency VoIP & C#/.NET architecture | [`bilal-micro/SIP-Handler`](https://github.com/bilal-micro/SIP-Handler) | Multi-threaded Windows WPF/MVVM workbench; bulk SIP account verification; concurrent outbound dialing; automated call transfers; event-chained Ozeki SDK orchestration; `docs/flows/` + `showcase/` | C#, .NET Framework, WPF, MVVM, Ozeki SDK |
-| Zero-server desktop apps & cloud workflow automation | [`bilal-micro/branch-report-hub`](https://github.com/bilal-micro/branch-report-hub) | WPF desktop client; Firebase Realtime Database + Storage for lab accounts and monthly `.xlsx` reports; Google Drive API v3 upload + permissions; Gmail API v1 distribution; no custom backend; `docs/flows/` + `showcase/` | C#, .NET, WPF, Firebase, Google APIs |
-| Binary parsing, XML profiles & fail-closed patching | [`bilal-micro/Tunning-system-WPF`](https://github.com/bilal-micro/Tunning-system-WPF) | Offline-first 6-project layered WPF/MVVM + .NET solution; XXE-hardened XML vendor-profile loader; DTC table decoding; parameterized `Sum`/`Xor`/`CRC` checksums; fail-closed binary patching with `DryRun` and atomic `.bak` writes; 61 xUnit facts; CI on `windows-latest`; `docs/flows/` + `docs/assets/`; zero OEM firmware bundled | C#, .NET, WPF, MVVM, xUnit |
-| Linux automation, shell tooling & DevOps | [`bilal-micro/UbuntuCustomization`](https://github.com/bilal-micro/UbuntuCustomization) | Interactive Bash `theme-switcher.sh`; 8 palettes; selective shell/tmux/starship/terminal/editor/bar/GTK/MOTD theming; timestamped backups and rollback; Verity assistant helper | Bash, Python, Linux, SSH |
-| Enterprise API docs & messaging integrations | [`bilal-micro/WHSender-API-Docs`](https://github.com/bilal-micro/WHSender-API-Docs) | Public REST reference for WhatsApp automation endpoints: send, send-url, pause/resume queue controls | REST API documentation |
+| AI engineering control plane, MCP & deterministic verification | [`bilal-micro/mainflow-architecture-showcase`](https://github.com/bilal-micro/mainflow-architecture-showcase) | Four pillars: Orchestrator Studio (`Plan`/`Edit`/`Review` turns, MCP consent, 3-worker SQLite WAL IPC), Planner/Searcher MCP (Tree-sitter for 8 languages + 768-dim semantic search), safe read-only Git/CI Gitter MCP, and SystemDestructor (Python control plane + Go deterministic data plane, 5 workload runners); `docs/01_overview`–`05_adrs`, `showcase/demo-{dark,light}.svg` | Architecture docs, Python, Go, Tree-sitter, SQLite, MCP |
+| Multi-tenant healthcare ERP, offline sync & double-entry ledger | [`bilal-micro/ez-health-architecture-showcase`](https://github.com/bilal-micro/ez-health-architecture-showcase) | Live clinic platform: five client surfaces, zero-trust edge gateway (JWT/HMAC/RBAC), seven database-per-service domains, Flutter offline SQLite mirror with FIFO replay, immutable row-locked double-entry ledger, gateway-terminated WebSocket channels, Go WhatsApp daemon; `docs/01-overview`–`07-adrs`, `showcase/demo-{dark,light}.svg` | Architecture docs, Microservices, PostgreSQL, Redis, WebSockets, Go |
+| High-scale multi-tenant messaging & dual-Redis/PgBouncer architecture | [`bilal-micro/WHSender-Showcase`](https://github.com/bilal-micro/WHSender-Showcase) | Multi-tenant WhatsApp platform: edge proxy + identity/API gateway, Meta Cloud API + Go Session Bridge dual channel, dual-Redis broker vs cache/pub-sub isolation, PgBouncer transaction pooling + chatbot DB split, isolated Celery queues, visual chatbot flow engine, live-support inbox; `docs/01-architecture`–`05-adrs`, `showcase/demo-{dark,light}.svg` | Architecture docs, Django, DRF, Go, PostgreSQL, Redis, Celery |
+
+### Flagship engineering repositories
+
+| Goal / What visitors want to see | Repository | Verified architecture proof | Primary stack |
+| :--- | :--- | :--- | :--- |
+| Multi-agent AI & LLM pipelines | [`bilal-micro/CVCustomizerAgents`](https://github.com/bilal-micro/CVCustomizerAgents) | Human-in-the-loop multi-agent LaTeX CV optimization on Django 6 + React 19; ATS keyword extraction; deterministic fuzzy + LLM gap analysis; HITL Skill Translation; strict scoring gates; Fernet-encrypted BYOK OpenRouter routing; SQLite state; thread-based workers; `docs/flows/` + `showcase/` | Python, Django, DRF, React, TypeScript, SQLite, Docker |
+| Semantic search, NLP & bilingual retrieval (EN/AR) | [`bilal-micro/hybrid-vector-search-engine`](https://github.com/bilal-micro/hybrid-vector-search-engine) | Django REST Framework + `intfloat/multilingual-e5-small` 384-dim dense retrieval; PostgreSQL relational price filtering; `transaction.on_commit` vector sync; in-memory NumPy flat-file vector store (`product_vectors.txt`) with pgvector/FAISS upgrade path; side-by-side SQL lexical benchmark; `docs/flows/` + `showcase/` | Python, DRF, SentenceTransformers, PostgreSQL, Redis/Celery wiring, Docker |
+| Web scraping, ETL & resilient data pipelines | [`bilal-micro/LeadForge`](https://github.com/bilal-micro/LeadForge) | Plugin scraper architecture (`BaseScraper` auto-discovery); Google Maps and marketplace/directory harvesting; anti-block HTTP core with rate limiting, backoff, UA rotation, proxy support; deterministic multi-key dedupe; atomic checkpoints; JSON/JSONL/CSV/HMAC webhook exporters; `showcase/` | Python, Playwright, CLI, Chrome Extension |
+| High-concurrency VoIP & C#/.NET architecture | [`bilal-micro/SIP-Handler`](https://github.com/bilal-micro/SIP-Handler) | Multi-threaded Windows WPF/MVVM workbench; bulk SIP account verification; concurrent outbound dialing; Attended/Blind transfers; event-chained Ozeki SDK orchestration; lock-guarded flat-file logging; `docs/flows/` + `showcase/` | C#, .NET Framework, WPF, MVVM, Ozeki SDK |
+| Zero-server desktop apps & cloud workflow automation | [`bilal-micro/branch-report-hub`](https://github.com/bilal-micro/branch-report-hub) | WPF desktop client; Firebase Realtime Database + Storage for lab accounts and monthly `.xlsx` reports; role-gated navigation; Google Drive API v3 upload + permissions; Gmail API v1 distribution; no custom backend; `docs/flows/` + `showcase/` | C#, .NET, WPF, Firebase, Google APIs |
+| Automotive/ECU binary parsing, XML profiles & fail-closed patching | [`bilal-micro/Tunning-system-WPF`](https://github.com/bilal-micro/Tunning-system-WPF) | Offline-first 6-project layered WPF/MVVM + .NET solution; MaterialDesign shell; XXE-hardened XML vendor-profile loader; ISO 15031-6 DTC binary parser; parameterized `Sum`/`Xor`/`CRC` checksums; fail-closed binary patching with `DryRun` and atomic `.bak` writes; 61 xUnit facts; CI on `windows-latest`; `docs/flows/` + `docs/assets/`; zero OEM firmware bundled | C#, .NET, WPF, MVVM, xUnit |
+| Linux automation, shell tooling & DevOps | [`bilal-micro/UbuntuCustomization`](https://github.com/bilal-micro/UbuntuCustomization) | Interactive Bash `theme-switcher.sh`; 8 palettes; live truecolor preview; selective shell/tmux/starship/terminal/editor/bar/GTK/MOTD theming; timestamped backups and rollback; Verity assistant helper | Bash, Python, Linux, SSH |
 
 ### Verified visual previews and live demo
 
-All links below returned `HTTP 200` during the `2026-12-27` audit. `README.md` links each repo’s **Visual Preview** to its animated `.svg` (never to raw `showcase/demo.html`) and links `LeadForge`’s **Live Demo** to the verified page.
+All links below returned `HTTP 200` during the `2026-12-28` audit. `README.md` links each showcase to `showcase/demo-dark.svg`, each repo’s **Visual Preview** to its animated `.svg` (never to raw `showcase/demo.html`), and verified HTTP 200 pages as **Live Demo**.
 
 | Repository | Visual Preview URL | Live Demo URL |
 | :--- | :--- | :--- |
+| `mainflow-architecture-showcase` | `https://github.com/bilal-micro/mainflow-architecture-showcase/blob/main/showcase/demo-dark.svg` | — |
+| `ez-health-architecture-showcase` | `https://github.com/bilal-micro/ez-health-architecture-showcase/blob/main/showcase/demo-dark.svg` | `https://ezhealth.cloud` |
+| `WHSender-Showcase` | `https://github.com/bilal-micro/WHSender-Showcase/blob/main/showcase/demo-dark.svg` | — |
 | `CVCustomizerAgents` | `https://github.com/bilal-micro/CVCustomizerAgents/blob/main/showcase/demo.svg` | — |
 | `hybrid-vector-search-engine` | `https://github.com/bilal-micro/hybrid-vector-search-engine/blob/main/showcase/architecture-simulation.svg` | — |
 | `LeadForge` | `https://github.com/bilal-micro/LeadForge/blob/main/showcase/demo.svg` | `https://belal-hassan.com/demos/scraper-pipeline` |
+| `Tunning-system-WPF` | `https://github.com/bilal-micro/Tunning-system-WPF/blob/main/docs/assets/flow-simulation.svg` | — |
 | `SIP-Handler` | `https://github.com/bilal-micro/SIP-Handler/blob/main/showcase/architecture-flow.svg` | — |
 | `branch-report-hub` | `https://github.com/bilal-micro/branch-report-hub/blob/main/showcase/simulation.svg` | — |
-| `Tunning-system-WPF` | `https://github.com/bilal-micro/Tunning-system-WPF/blob/main/docs/assets/flow-simulation.svg` | — |
 
-`Tunning-system-WPF` links its **Visual Preview** to `docs/assets/flow-simulation.svg`; its pre-rewrite `showcase/demo.html` is intentionally not linked.
+`Tunning-system-WPF` links its **Visual Preview** to `docs/assets/flow-simulation.svg`; its pre-rewrite `showcase/demo.html` is intentionally not linked. Architecture Showcases link their ADR folders (`docs/05_adrs` for MainFlow and WHSender, `docs/07-adrs` for EZ Health).
 
 ### Secondary public repositories
 
 | Repository | Verified scope |
 | :--- | :--- |
-| [`bilal-micro/USSD-APP`](https://github.com/bilal-micro/USSD-APP) | Android/Java application package `com.example.vodafone_cash` with SQLite helper (`DBConnections.java`), single-transfer and mass-transfer flows, and USSD code management |
-| [`bilal-micro/robot-car-nodemcu`](https://github.com/bilal-micro/robot-car-nodemcu) | NodeMCU `.ino` firmware, Android joystick APK, and Python ASGI/TCP-WebSocket bridge server |
-| [`bilal-micro/LeetCode`](https://github.com/bilal-micro/LeetCode) | C# algorithm and data-structure practice solutions |
+| [`bilal-micro/robot-car-nodemcu`](https://github.com/bilal-micro/robot-car-nodemcu) | ESP8266 NodeMCU `.ino` firmware driving a dual H-bridge via PWM, Android joystick over TCP (`:6019`), and Python/Django Channels ASGI TCP→WebSocket bridge; early prototype with documented lab-only security limits |
 
 ### Exclusions, removals and security notes
 
+- **Removed on `2026-12-28`: `WHSender-API-Docs`** — `https://github.com/bilal-micro/WHSender-API-Docs` returned `HTTP 404` (`Could not resolve to a Repository`); superseded in the catalog by the live [`WHSender-Showcase`](https://github.com/bilal-micro/WHSender-Showcase).
+- **Removed on `2026-12-28`: `USSD-APP`** — returned `HTTP 404` and is no longer publicly accessible (repository now private).
+- **Removed on `2026-12-28`: `LeetCode`** — returned `HTTP 404` (`Could not resolve to a Repository`).
 - **`google-account-orchestrator`** is intentionally omitted from [`README.md`](../README.md) (`Q1` decision): do not feature a GoLogin/browser-account bot on the executive profile, and its repository README warning remains a security concern.
 - **`Tunning-system-WPF`** was promoted from exclusion to the public catalog on `2026-12-27` after its pre-publish audit confirmed the repository is public, OEM firmware dumps and build artifacts were purged from git history, and no secrets remain; the low-severity icon/logo redistribution check remains tracked in its `docs/PRE_PUBLISH_AUDIT.md`. `File Express` remains the WPF/C# production case study.
 - **`CVS/`** contains private CV exports and personal contact data. It is now untracked from the git index (`git rm -r --cached CVS/`) and ignored via `.gitignore`, while local PDFs stay on disk. **History caveat:** the 20 PDFs were previously committed (`1f9f88d`) and remain in git history until a separate history rewrite (e.g. `git filter-repo`) and force-push are approved.
 - **Removed `GitHub Followers` hero badge** and the **entire `## 📊 GitHub Analytics` section** (`Q2` decision): both duplicated navigation or relied on timing-out/blocked embed providers (`streak-stats.demolab.com`, `github-profile-summary-cards.vercel.app`).
 - **Messaging alignment (`Q3`):** Every reliability claim in `README.md` and `assets/footer-{dark,light}.svg` now uses `Zero-Downtime`; zero `99.9%` claims remain.
-- Forked repositories, scratch/test repos (`TEST`, `theme`), and legacy duplicate docs (`WHSender-APIDocs`) are excluded from the profile navigator.
+- Forked repositories, scratch/test repos (`TEST`, `theme`), and legacy duplicate docs (`WHSender-APIDocs`) are excluded from the profile navigator. The 13 verified public non-fork, non-archived repositories consist of this profile repo, the 3 Architecture Showcases, 7 engineering repositories, `robot-car-nodemcu`, and the excluded `google-account-orchestrator`.
 
 ---
 
@@ -126,6 +139,8 @@ Several repositories were renamed after earlier README revisions. Use the canoni
 | `SearchEngine-NLP` | [`bilal-micro/hybrid-vector-search-engine`](https://github.com/bilal-micro/hybrid-vector-search-engine) | Renamed; old URL redirected |
 | `File-Sharing` | [`bilal-micro/branch-report-hub`](https://github.com/bilal-micro/branch-report-hub) | Renamed; old URL redirected |
 | *(new)* | [`bilal-micro/LeadForge`](https://github.com/bilal-micro/LeadForge) | Added as flagship scraping/ETL repository |
+| `WHSender-API-Docs` | [`bilal-micro/WHSender-Showcase`](https://github.com/bilal-micro/WHSender-Showcase) | Removed (404); replaced by the live architecture showcase |
+| `USSD-APP`, `LeetCode` | *(removed)* | No longer publicly resolvable; deleted from `<details>` on `2026-12-28` |
 
 ---
 
@@ -139,7 +154,7 @@ Current section order in [`README.md`](../README.md):
 4. `## 🧭 How I Help` — capabilities SVG and bottleneck → fix → proof table.
 5. `## 🏗️ Production Case Studies` — EZ Health, WhSender, Intishar, File Express, SieraNet.
 6. `## 🔎 Find What You're Looking For` — goal/strength → verified repository routing table.
-7. `## 🚀 Open-Source Proof` — three categorized tables (**AI & Data Systems**, **Desktop, Systems & Binary Tooling**, **Automation, Infra & Docs**) with `Diagrams` / `Visual Preview` / `Live Demo` links, followed by a collapsible secondary-public-repo list.
+7. `## 🚀 Open-Source Proof` — four categorized tables (**Architecture & System Design Showcases**, **AI, Search & Data Systems**, **Desktop, Systems & Binary Tooling**, **Automation & Infra**) with `Docs & ADRs` / `Diagrams` / `Visual Preview` / `Live Demo` links, followed by a collapsible secondary-public-repo list (`robot-car-nodemcu` only).
 8. `## 🛠️ Tech Stack` — skill icon grid and collapsible stack/education details.
 9. `## 🤝 Work With Me` — dual-track recruiter/founder CTA and direct contact links.
 

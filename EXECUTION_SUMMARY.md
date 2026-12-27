@@ -107,3 +107,28 @@
 ### Needs Review
 - Low-severity licensing note from `Tunning-system-WPF/docs/PRE_PUBLISH_AUDIT.md`: confirm redistribution rights for `logo.jpg` and `Client.WPF/assets/*.png` at the source repo (non-blocking for linking the repo).
 - Open `docs/flows/01_repo_reference_map.excalidraw` in Excalidraw to confirm the new row renders cleanly.
+
+---
+
+## Live Public Repository Sync & Architecture Showcases (2026-12-28)
+
+### What Was Done
+- **Verified live GitHub state:** Confirmed 3 Architecture Showcases (`mainflow-architecture-showcase`, `ez-health-architecture-showcase`, `WHSender-Showcase`) and 7 engineering repos are public, non-archived, default branch `main`, with every linked ADR folder, `docs/flows/`, `showcase/*.svg`, and live demo returning `HTTP 200`. Confirmed `WHSender-API-Docs`, `USSD-APP`, and `LeetCode` return `HTTP 404` (dead or now private).
+- **Updated `README.md`:** Expanded `## 🔎 Find What You're Looking For` to 10 goal rows (adding the 3 Architecture Showcases) and reorganized `## 🚀 Open-Source Proof` into 4 tables (**Architecture & System Design Showcases**, **AI, Search & Data Systems**, **Desktop, Systems & Binary Tooling**, **Automation & Infra**). Refreshed repo summaries, grounded `hybrid-vector-search-engine` wording in its live `README.md` (in-memory NumPy flat-file store with pgvector/FAISS upgrade path), removed the 3 dead/private links, and kept only `robot-car-nodemcu` in `<details>`. Hero, badges, anchors, case studies, stack, footer, and `Zero-Downtime` wording preserved.
+- **Updated `docs/PROJECT_CONTEXT.md`:** Added the Architecture Showcases catalog table, refreshed flagship rows, updated the verified previews/demo table with `showcase/demo-dark.svg` and `ezhealth.cloud`, recorded the removals, and refreshed the README structure section (four proof tables).
+- **Expanded Excalidraw map:** Rebuilt `docs/flows/01_repo_reference_map.excalidraw` to 10 rows (3 showcases + 7 engineering repos) with bound labels/arrows and updated footer; updated `docs/flows/README.md`.
+- **Validated:** JSON/bindings, HTTP links, GFM anchor slugs, `&amp;` escaping, line counts, and scope (`git status` / `git diff`).
+
+### Changes Made
+- **Modified:** `README.md`
+- **Modified:** `docs/PROJECT_CONTEXT.md`
+- **Modified:** `docs/flows/01_repo_reference_map.excalidraw`
+- **Modified:** `docs/flows/README.md`
+- **Created:** `Plans/Documentary/2026-12-28_00_21_TODO_PLAN.md`
+- **Updated:** `EXECUTION_SUMMARY.md`
+
+### Needs Review
+- Preview `README.md` in GitHub Light/Dark modes to confirm the new 4-table Open-Source Proof section and 10-row navigator wrap cleanly.
+- Confirm the `hybrid-vector-search-engine` wording choice (live README in-memory NumPy store vs. GitHub description mentioning pgvector HNSW); update both if the repository code/README is later aligned.
+- Open `docs/flows/01_repo_reference_map.excalidraw` in Excalidraw to confirm the 10-row layout renders cleanly.
+- Keep `CVS/` private; history rewrite for prior PDF commits remains pending.

@@ -6,7 +6,7 @@ This folder contains editable Excalidraw v2 diagrams that explain how the `bilal
 
 | File | Purpose | Open With | Source References |
 | :--- | :--- | :--- | :--- |
-| [`01_repo_reference_map.excalidraw`](01_repo_reference_map.excalidraw) | Goal-based reference map: **If you want to see X → what I'm good at → verified public repo** for 8 flagship public repositories, plus a pointer to secondary repos in the README `<details>` block. | Drag into [excalidraw.com](https://excalidraw.com) or open with the VS Code **Excalidraw** extension. | [`README.md`](../../README.md) (`Find What You're Looking For`, `Open-Source Proof`), [`docs/PROJECT_CONTEXT.md`](../PROJECT_CONTEXT.md) (sections 3–4) |
+| [`01_repo_reference_map.excalidraw`](01_repo_reference_map.excalidraw) | Goal-based reference map: **If you want to see X → what I'm good at → verified public repo** for 10 public repositories (3 Architecture Showcases + 7 flagship engineering repos), plus a pointer to `robot-car-nodemcu` in the README `<details>` block. | Drag into [excalidraw.com](https://excalidraw.com) or open with the VS Code **Excalidraw** extension. | [`README.md`](../../README.md) (`Find What You're Looking For`, `Open-Source Proof`), [`docs/PROJECT_CONTEXT.md`](../PROJECT_CONTEXT.md) (sections 3–4) |
 
 ## Visual Conventions
 
@@ -23,7 +23,7 @@ The diagram JSON is validated for:
 1. Valid JSON with `type: "excalidraw"` and `version: 2`.
 2. Unique element IDs.
 3. Non-dangling `containerId`, `startBinding.elementId`, and `endBinding.elementId` references.
-4. No overlapping row blocks in the 8-row layout.
+4. No overlapping row blocks in the 10-row layout.
 
 ```bash
 python3 - <<'PY'
