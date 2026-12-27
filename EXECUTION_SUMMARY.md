@@ -57,3 +57,32 @@
 - Preview `README.md` on GitHub Light/Dark and mobile width to confirm the new reference table wraps cleanly.
 - Open `docs/flows/01_repo_reference_map.excalidraw` in Excalidraw and confirm the bound labels render as expected.
 - Revisit `google-account-orchestrator` only after its repository history is verified clean; keep `CVS/` private.
+
+---
+
+## Profile Visual Audit, Self-Hosted Badges & Privacy Hygiene (2026-12-27)
+
+### What Was Done
+- **Privacy hygiene:** Created `.gitignore` (`CVS/`, `.DS_Store`, `*.tmp`) and ran `git rm -r --cached CVS/` to untrack 20 private CV PDFs from the index while keeping local files. **History caveat:** the PDFs remain in git history (`1f9f88d`) until a separate history rewrite and force-push are approved.
+- **Created 4 self-hosted action badges** (`assets/badges/portfolio.svg`, `email.svg`, `ezhealth.svg`, `linkedin.svg`): pure GitHub-safe SVGs (`height="28"`, `rx="6"`, inline vector icon, uppercase label, zero `<script>`/`foreignObject`/external fonts/images) replacing the 4 `shields.io` hero badges and fixing the removed `linkedin` Simple Icons slug.
+- **Removed brittle/duplicate embeds:** dropped the `GitHub Followers` hero badge and removed the entire `## 📊 GitHub Analytics` section (`streak-stats.demolab.com`, `github-profile-summary-cards.vercel.app`).
+- **Aligned messaging:** replaced every `99.9%` reference in `README.md`, `assets/footer-dark.svg`, and `assets/footer-light.svg` with `Zero-Downtime` / `zero-downtime reliability`.
+- **Upgraded Open-Source Proof:** split the catalog into 3 category tables (**AI & Data Systems**, **Desktop, Systems & Binary Tooling**, **Automation, Infra & Docs**), linked **Visual Preview** to each repo’s verified `showcase/*.svg` (never raw `demo.html`), linked `LeadForge` **Live Demo** to verified `https://belal-hassan.com/demos/scraper-pipeline`, moved `WHSender-API-Docs` into the catalog, and kept `<details>` for `USSD-APP`, `robot-car-nodemcu`, and `LeetCode`.
+- **Kept exclusions:** `google-account-orchestrator` and `Tunning-system-WPF` remain omitted from `README.md`.
+- **Synced documentation:** updated `docs/PROJECT_CONTEXT.md` with the badge table, verified preview/demo URLs, removals, and `CVS/` untracking caveat.
+
+### Changes Made
+- **Created:** `.gitignore`
+- **Created:** `assets/badges/portfolio.svg`
+- **Created:** `assets/badges/email.svg`
+- **Created:** `assets/badges/ezhealth.svg`
+- **Created:** `assets/badges/linkedin.svg`
+- **Modified:** `assets/footer-dark.svg`
+- **Modified:** `assets/footer-light.svg`
+- **Modified:** `README.md`
+- **Modified:** `docs/PROJECT_CONTEXT.md`
+- **Updated:** `EXECUTION_SUMMARY.md`
+
+### Needs Review
+- Decide whether to rewrite git history (e.g. `git filter-repo`) and force-push to purge the previously committed `CVS/*.pdf` files from remote history.
+- Preview `README.md` on GitHub Light/Dark to confirm the self-hosted badges render crisply on Camo and all preview/demo links resolve.

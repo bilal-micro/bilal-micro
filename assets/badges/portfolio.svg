@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 194 28" width="194" height="28" role="img" aria-labelledby="badge-portfolio-title">
+  <title id="badge-portfolio-title">Explore Belal Hassan Portfolio</title>
+  <rect width="194" height="28" rx="6" fill="#4F46E5" />
+  <g fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="17" cy="14" r="6.5" />
+    <ellipse cx="17" cy="14" rx="3" ry="6.5" />
+    <path d="M10.5 14h13" />
+  </g>
+  <text x="31" y="18.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#FFFFFF">EXPLORE PORTFOLIO</text>
+</svg>

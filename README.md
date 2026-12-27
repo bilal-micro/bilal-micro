@@ -9,30 +9,27 @@
 <p align="center">
   <a href="https://belal-hassan.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3200&amp;pause=1100&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=36&amp;lines=Architecting+99.9%25-Uptime+Microservices+%26+Multi-Tenant+B2B+SaaS;Founder+%40+EZ+Health+%E2%80%A2+Ex-WhSender+(Meta+Tech+Partner+Certified);50%2B+Node+AI+Automation+%E2%80%A2+ZATCA+Phase+2+%E2%80%A2+5%2B+Years+in+Production">
-      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3200&amp;pause=1100&amp;color=4F46E5&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=36&amp;lines=Architecting+99.9%25-Uptime+Microservices+%26+Multi-Tenant+B2B+SaaS;Founder+%40+EZ+Health+%E2%80%A2+Ex-WhSender+(Meta+Tech+Partner+Certified);50%2B+Node+AI+Automation+%E2%80%A2+ZATCA+Phase+2+%E2%80%A2+5%2B+Years+in+Production">
-      <img alt="Animated headline: Architecting 99.9%-Uptime Microservices and Multi-Tenant B2B SaaS, Founder at EZ Health, Ex-WhSender Meta Tech Partner Certified, 50+ Node AI Automation and ZATCA Phase 2" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3200&amp;pause=1100&amp;color=4F46E5&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=36&amp;lines=Architecting+99.9%25-Uptime+Microservices+%26+Multi-Tenant+B2B+SaaS;Founder+%40+EZ+Health+%E2%80%A2+Ex-WhSender+(Meta+Tech+Partner+Certified);50%2B+Node+AI+Automation+%E2%80%A2+ZATCA+Phase+2+%E2%80%A2+5%2B+Years+in+Production">
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3200&amp;pause=1100&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=36&amp;lines=Architecting+Zero-Downtime+Microservices+%26+Multi-Tenant+B2B+SaaS;Founder+%40+EZ+Health+%E2%80%A2+Ex-WhSender+(Meta+Tech+Partner+Certified);50%2B+Node+AI+Automation+%E2%80%A2+ZATCA+Phase+2+%E2%80%A2+5%2B+Years+in+Production">
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3200&amp;pause=1100&amp;color=4F46E5&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=36&amp;lines=Architecting+Zero-Downtime+Microservices+%26+Multi-Tenant+B2B+SaaS;Founder+%40+EZ+Health+%E2%80%A2+Ex-WhSender+(Meta+Tech+Partner+Certified);50%2B+Node+AI+Automation+%E2%80%A2+ZATCA+Phase+2+%E2%80%A2+5%2B+Years+in+Production">
+      <img alt="Animated headline: Architecting Zero-Downtime Microservices and Multi-Tenant B2B SaaS, Founder at EZ Health, Ex-WhSender Meta Tech Partner Certified, 50+ Node AI Automation and ZATCA Phase 2" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3200&amp;pause=1100&amp;color=4F46E5&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=36&amp;lines=Architecting+Zero-Downtime+Microservices+%26+Multi-Tenant+B2B+SaaS;Founder+%40+EZ+Health+%E2%80%A2+Ex-WhSender+(Meta+Tech+Partner+Certified);50%2B+Node+AI+Automation+%E2%80%A2+ZATCA+Phase+2+%E2%80%A2+5%2B+Years+in+Production">
     </picture>
   </a>
 </p>
 
 <p align="center">
   <a href="https://belal-hassan.com">
-    <img src="https://img.shields.io/badge/Explore_Portfolio-4F46E5?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Explore Belal Hassan Portfolio at belal-hassan.com" height="30">
+    <img src="./assets/badges/portfolio.svg" alt="Explore Belal Hassan Portfolio at belal-hassan.com" width="194" height="28">
   </a>
   <a href="mailto:belal.hassan.saady@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Belal-0284C7?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Belal Hassan Saady" height="30">
+    <img src="./assets/badges/email.svg" alt="Email Belal Hassan Saady" width="137" height="28">
   </a>
   <a href="https://ezhealth.cloud">
-    <img src="https://img.shields.io/badge/See_EZ_Health_Live-059669?style=for-the-badge&amp;logo=icloud&amp;logoColor=white" alt="See EZ Health Live at ezhealth.cloud" height="30">
+    <img src="./assets/badges/ezhealth.svg" alt="See EZ Health Live at ezhealth.cloud" width="188" height="28">
   </a>
   <a href="https://www.linkedin.com/in/bilal-hassan-8565ba191">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect with Belal Hassan on LinkedIn" height="30">
+    <img src="./assets/badges/linkedin.svg" alt="Connect with Belal Hassan on LinkedIn" width="210" height="28">
   </a>
-  <a href="https://github.com/bilal-micro?tab=followers">
-    <img src="https://img.shields.io/github/followers/bilal-micro?label=Followers&amp;style=for-the-badge&amp;logo=github&amp;labelColor=1E293B&amp;color=4F46E5" alt="GitHub Followers count for bilal-micro" height="30">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=bilal-micro&amp;label=Views&amp;color=0284C7&amp;style=for-the-badge" alt="GitHub Profile Views count for bilal-micro" height="30">
+  <img src="https://komarev.com/ghpvc/?username=bilal-micro&amp;label=Views&amp;color=0284C7&amp;style=for-the-badge" alt="GitHub Profile Views count for bilal-micro" height="28">
 </p>
 
 <p align="center">
@@ -74,7 +71,7 @@
 
 | The Bottleneck Teams Hit | How I Architect the Fix | Verified Proof |
 | :--- | :--- | :--- |
-| **Fragile monoliths &amp; deployment downtime** blocking enterprise deals | Split into resilient microservices with centralized gateways, queues, and **Nginx + Lua** zero-downtime failover | **99.9% uptime** across 6+ services (`WhSender`) &amp; 7 services (`EZ Health`) |
+| **Fragile monoliths &amp; deployment downtime** blocking enterprise deals | Split into resilient microservices with centralized gateways, queues, and **Nginx + Lua** zero-downtime failover | **Zero-downtime failover** across 6+ services (`WhSender`) &amp; 7 services (`EZ Health`) |
 | **Slow feature shipping** &amp; repeated auth/chat/payment rewrites | Build reusable core service modules, clean multi-tenant boundaries, and mentor engineers on shared standards | **50% faster** product delivery leading 3–5 engineers (`Intishar LLC`) |
 | **Manual ops &amp; disconnected workflows** burning hours daily | Ship real-time WebSockets, high-concurrency engines, and **50+ node AI/NLP** visual automation flows | **-80%** clinic wait confusion (`EZ Health`) &amp; **8h → 15m** validation (`SieraNet`) |
 
@@ -85,7 +82,7 @@
 | System &amp; Role | The Challenge → Architecture Delivered | Verified Business Outcome | Core Stack |
 | :--- | :--- | :--- | :--- |
 | **[EZ Health Platform](https://ezhealth.cloud)**<br>*Founder &amp; Backend Architect*<br>`2025 – Present` | Clinics needed unified booking, billing, imaging, and live queues with strict KSA compliance → Architected **7 microservices** with HMAC auth, **ZATCA Phase 2** invoicing, and WebSocket live queues. | **-80% patient wait-time confusion** across thousands of monthly visits; live production SaaS. | `Python` `Django` `React` `React Native` `PostgreSQL` `Redis` `Celery` `Docker` |
-| **Target Platform (WhSender)**<br>*Senior Backend &amp; System Architect*<br>`2023 – 2025` | Enterprise WhatsApp automation needed zero-downtime scale and visual AI flows → Built **6+ microservices**, **Nginx + Lua** failover, a **50+ node AI/NLP flow builder**, and led **Meta Tech Partner** certification. | **99.9% production uptime** and official **Meta Tech Partner** enterprise readiness. | `Python` `Django` `RabbitMQ` `Celery` `Redis` `Nginx/Lua` `PostgreSQL` `Meta API` |
+| **Target Platform (WhSender)**<br>*Senior Backend &amp; System Architect*<br>`2023 – 2025` | Enterprise WhatsApp automation needed zero-downtime scale and visual AI flows → Built **6+ microservices**, **Nginx + Lua** failover, a **50+ node AI/NLP flow builder**, and led **Meta Tech Partner** certification. | **Zero-downtime production failover** and official **Meta Tech Partner** enterprise readiness. | `Python` `Django` `RabbitMQ` `Celery` `Redis` `Nginx/Lua` `PostgreSQL` `Meta API` |
 | **Intishar LLC**<br>*Backend Dev &amp; Technical Lead*<br>`2024 – 2025` | Multiple B2B products duplicated core infrastructure and needed regional ERP compliance → Led **3–5 engineers**; built reusable Chat/Notifications/Payments services, an **8-module multi-tenant B2B ERP** (UAE/KSA), and vendor ETL pipelines. | **50% faster** delivery across new products with UAE/KSA ZATCA compliance. | `Python` `Django/DRF` `React` `PostgreSQL` `Docker` `JWT/OAuth` `ZATCA API` |
 | **File Express**<br>*Software Engineer (Contract)*<br>`2021 – 2023` | Automotive diagnostics software needed secure remote sharing and monetization → Built 2 B2B SaaS platforms, binary-analysis ECU tuning map generator, **TLS 1.2 MITM proxy**, and C#/WPF subscription clients. | Protected proprietary workflows and enabled recurring B2B remote access. | `C#` `.NET/WPF` `Python` `Flask` `Django` `MySQL` `TLS 1.2` `VPN` |
 | **SieraNet (ISP)**<br>*Software Engineer (Contract)*<br>`2021 – 2022` | Manual SIP/VoIP account testing consumed full engineering workdays → Engineered a high-concurrency C#/WPF validation platform (Ozeki SDK + thread pooling + MVVM). | Cut validation from **8 hours to 15 minutes** per batch. | `C#` `WPF` `MVVM` `Ozeki SDK` `SIP/VoIP` |
@@ -112,20 +109,32 @@
 
 *Most of my enterprise systems live under NDA—these public repositories show how I structure AI agents, bilingual search, scraping pipelines, Linux automation, and .NET desktop architecture in the open.*
 
+### AI &amp; Data Systems
+
 | Repository | Architecture &amp; Outcome | Stack |
 | :--- | :--- | :--- |
-| **[CVCustomizerAgents](https://github.com/bilal-micro/CVCustomizerAgents)** | Human-in-the-loop multi-agent LaTeX CV optimizer with ATS keyword extraction, deterministic fuzzy + LLM gap analysis, strict scoring gates, and BYOK model routing. [Flow diagrams](https://github.com/bilal-micro/CVCustomizerAgents/tree/main/docs/flows) | `Python` `Django` `DRF` `React` `SQLite` `Docker` |
-| **[hybrid-vector-search-engine](https://github.com/bilal-micro/hybrid-vector-search-engine)** | DRF + SentenceTransformers bilingual search: 384-dim dense retrieval, PostgreSQL relational price filtering, `transaction.on_commit` vector sync, and a side-by-side lexical benchmark. [Diagrams](https://github.com/bilal-micro/hybrid-vector-search-engine/tree/main/docs/flows) · [Simulator](https://github.com/bilal-micro/hybrid-vector-search-engine/tree/main/showcase) | `Python` `DRF` `SentenceTransformers` `PostgreSQL` `Docker` |
-| **[LeadForge](https://github.com/bilal-micro/LeadForge)** | Plugin-based scraping suite for business directories, Google Maps, marketplaces, and e-commerce tables: anti-block HTTP core, dedupe, checkpoint/resume, and JSONL/CSV/HMAC webhook export. [Simulator](https://github.com/bilal-micro/LeadForge/tree/main/showcase) | `Python` `Playwright` `CLI` `Chrome Extension` |
-| **[SIP-Handler](https://github.com/bilal-micro/SIP-Handler)** | Multi-threaded Windows WPF/MVVM workbench for bulk SIP verification, concurrent outbound dialing, and automated call transfers on Ozeki SDK. [Diagrams](https://github.com/bilal-micro/SIP-Handler/tree/main/docs/flows) · [Simulator](https://github.com/bilal-micro/SIP-Handler/tree/main/showcase) | `C#` `.NET` `WPF` `MVVM` |
-| **[branch-report-hub](https://github.com/bilal-micro/branch-report-hub)** | Zero-server WPF workspace syncing monthly branch Excel reports through Firebase RTDB + Storage, then distributing finalized workbooks via Google Drive + Gmail. [Diagrams](https://github.com/bilal-micro/branch-report-hub/tree/main/docs/flows) · [Simulator](https://github.com/bilal-micro/branch-report-hub/tree/main/showcase) | `C#` `.NET` `WPF` `Firebase` `Google APIs` |
+| **[CVCustomizerAgents](https://github.com/bilal-micro/CVCustomizerAgents)** | Human-in-the-loop multi-agent LaTeX CV optimizer with ATS keyword extraction, deterministic fuzzy + LLM gap analysis, strict scoring gates, and BYOK model routing. [Diagrams](https://github.com/bilal-micro/CVCustomizerAgents/tree/main/docs/flows) · [Visual Preview](https://github.com/bilal-micro/CVCustomizerAgents/blob/main/showcase/demo.svg) | `Python` `Django` `DRF` `React` `SQLite` `Docker` |
+| **[hybrid-vector-search-engine](https://github.com/bilal-micro/hybrid-vector-search-engine)** | DRF + SentenceTransformers bilingual search: 384-dim dense retrieval, PostgreSQL relational price filtering, `transaction.on_commit` vector sync, and a side-by-side lexical benchmark. [Diagrams](https://github.com/bilal-micro/hybrid-vector-search-engine/tree/main/docs/flows) · [Visual Preview](https://github.com/bilal-micro/hybrid-vector-search-engine/blob/main/showcase/architecture-simulation.svg) | `Python` `DRF` `SentenceTransformers` `PostgreSQL` `Docker` |
+| **[LeadForge](https://github.com/bilal-micro/LeadForge)** | Plugin-based scraping suite for business directories, Google Maps, marketplaces, and e-commerce tables: anti-block HTTP core, dedupe, checkpoint/resume, and JSONL/CSV/HMAC webhook export. [Live Demo](https://belal-hassan.com/demos/scraper-pipeline) · [Visual Preview](https://github.com/bilal-micro/LeadForge/blob/main/showcase/demo.svg) | `Python` `Playwright` `CLI` `Chrome Extension` |
+
+### Desktop, Systems &amp; Binary Tooling
+
+| Repository | Architecture &amp; Outcome | Stack |
+| :--- | :--- | :--- |
+| **[SIP-Handler](https://github.com/bilal-micro/SIP-Handler)** | Multi-threaded Windows WPF/MVVM workbench for bulk SIP verification, concurrent outbound dialing, and automated call transfers on Ozeki SDK. [Diagrams](https://github.com/bilal-micro/SIP-Handler/tree/main/docs/flows) · [Visual Preview](https://github.com/bilal-micro/SIP-Handler/blob/main/showcase/architecture-flow.svg) | `C#` `.NET` `WPF` `MVVM` |
+| **[branch-report-hub](https://github.com/bilal-micro/branch-report-hub)** | Zero-server WPF workspace syncing monthly branch Excel reports through Firebase RTDB + Storage, then distributing finalized workbooks via Google Drive + Gmail. [Diagrams](https://github.com/bilal-micro/branch-report-hub/tree/main/docs/flows) · [Visual Preview](https://github.com/bilal-micro/branch-report-hub/blob/main/showcase/simulation.svg) | `C#` `.NET` `WPF` `Firebase` `Google APIs` |
+
+### Automation, Infra &amp; Docs
+
+| Repository | Architecture &amp; Outcome | Stack |
+| :--- | :--- | :--- |
 | **[UbuntuCustomization](https://github.com/bilal-micro/UbuntuCustomization)** | Interactive Bash suite (`theme-switcher.sh`) applying 8 palettes across shell, tmux, starship, terminal, editors, bars, GTK desktop, and SSH MOTD with safe backups + rollback. | `Bash` `Python` `Linux` `SSH` |
+| **[WHSender-API-Docs](https://github.com/bilal-micro/WHSender-API-Docs)** | Public REST reference for WhSender WhatsApp automation endpoints (send, send-url, pause/resume queues). | `REST API Docs` |
 
 <details>
-  <summary><strong>More public repos (docs, older experiments &amp; practice)</strong></summary>
+  <summary><strong>More public repos (older experiments &amp; practice)</strong></summary>
   <br>
 
-  - **[WHSender-API-Docs](https://github.com/bilal-micro/WHSender-API-Docs)** — Public REST reference for WhSender WhatsApp automation endpoints (send, send-url, pause/resume queues).
   - **[USSD-APP](https://github.com/bilal-micro/USSD-APP)** — Java / Android / SQLite USSD automation for bulk Vodafone Cash transfers.
   - **[robot-car-nodemcu](https://github.com/bilal-micro/robot-car-nodemcu)** — Python / NodeMCU IoT robot car controlled over TCP/IP and WebSocket.
   - **[LeetCode](https://github.com/bilal-micro/LeetCode)** — C# algorithms and data-structure practice.
@@ -158,39 +167,6 @@
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bilal-micro&amp;theme=tokyonight">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bilal-micro&amp;theme=github">
-    <img alt="GitHub Profile Contribution Details for bilal-micro" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bilal-micro&amp;theme=github" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bilal-micro&amp;theme=tokyonight">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bilal-micro&amp;theme=github">
-    <img alt="GitHub Summary Statistics for bilal-micro" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bilal-micro&amp;theme=github" width="49%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bilal-micro&amp;theme=tokyonight">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bilal-micro&amp;theme=github">
-    <img alt="Repositories per Language for bilal-micro" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bilal-micro&amp;theme=github" width="49%">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=bilal-micro&amp;hide_border=true&amp;background=0F172A&amp;ring=38BDF8&amp;fire=818CF8&amp;currStreakLabel=38BDF8&amp;sideNums=F8FAFC&amp;currStreakNum=F8FAFC&amp;sideLabels=CBD5E1&amp;dates=94A3B8">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=bilal-micro&amp;hide_border=true&amp;background=F8FAFC&amp;ring=4F46E5&amp;fire=4F46E5&amp;currStreakLabel=4F46E5&amp;sideNums=0F172A&amp;currStreakNum=0F172A&amp;sideLabels=334155&amp;dates=475569">
-    <img alt="GitHub Contribution Streak for bilal-micro" src="https://streak-stats.demolab.com/?user=bilal-micro&amp;hide_border=true&amp;background=F8FAFC&amp;ring=4F46E5&amp;fire=4F46E5&amp;currStreakLabel=4F46E5&amp;sideNums=0F172A&amp;currStreakNum=0F172A&amp;sideLabels=334155&amp;dates=475569">
-  </picture>
-</p>
-
----
-
 ## 🤝 Work With Me
 
 *Whether you're hiring a hands-on **Senior / Staff Backend Architect** for a remote engineering team or need a **technical partner** to architect your next B2B SaaS or AI platform—let's talk.*
@@ -209,6 +185,6 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
-    <img alt="Building a mission-critical SaaS, AI workflow, or scaling your backend team? Let's architect it for 99.9% reliability from day one — belal.hassan.saady@gmail.com, belal-hassan.com, ezhealth.cloud" src="./assets/footer-light.svg" width="100%">
+    <img alt="Building a mission-critical SaaS, AI workflow, or scaling your backend team? Let's architect it for zero-downtime reliability from day one — belal.hassan.saady@gmail.com, belal-hassan.com, ezhealth.cloud" src="./assets/footer-light.svg" width="100%">
   </picture>
 </p>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 28" width="210" height="28" role="img" aria-labelledby="badge-linkedin-title">
+  <title id="badge-linkedin-title">Connect with Belal Hassan on LinkedIn</title>
+  <rect width="210" height="28" rx="6" fill="#0A66C2" />
+  <circle cx="12.1" cy="9.6" r="1.45" fill="#FFFFFF" />
+  <rect x="10.75" y="12.1" width="2.7" height="7.4" rx="0.6" fill="#FFFFFF" />
+  <path d="M15.45 12.1h2.55v1.15c.48-.8 1.4-1.35 2.58-1.35 1.95 0 3.22 1.32 3.22 3.62v4.93h-2.7v-4.35c0-1.05-.45-1.72-1.4-1.72-.92 0-1.6.64-1.6 1.85v4.22h-2.65v-8.35z" fill="#FFFFFF" />
+  <text x="31" y="18.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#FFFFFF">CONNECT ON LINKEDIN</text>
+</svg>

@@ -1,6 +1,6 @@
 # Project Context — `bilal-micro` GitHub Profile
 
-> Master context pack for the `bilal-micro` profile repository. It documents the profile README, adaptive SVG assets, brand design system, verified public-repository catalog, and safe maintenance workflow. Last verified against `main` at `1f9f88d`.
+> Master context pack for the `bilal-micro` profile repository. It documents the profile README, adaptive SVG assets, self-hosted action badges, brand design system, verified public-repository catalog, and safe maintenance workflow. Last verified against `main` at `1f9f88d`; audited `2026-12-27`.
 
 ---
 
@@ -11,7 +11,7 @@
 The profile is not a deployable application. It is a presentation and routing layer composed of:
 
 - A conversion-oriented GitHub profile [`README.md`](../README.md).
-- Four Light/Dark responsive SVG banner pairs in [`assets/`](../assets/).
+- Four Light/Dark responsive SVG banner pairs plus four self-hosted action badges in [`assets/`](../assets/).
 - Brand and UI governance in [`docs/DESIGN_SYSTEM.md`](DESIGN_SYSTEM.md).
 - A verified public-repository reference map that routes visitors by skill or goal.
 - Excalidraw architecture/reference diagrams under [`docs/flows/`](flows/).
@@ -28,15 +28,17 @@ Primary audience journeys:
 
 | Path | Role | Entry / Key Contents |
 | :--- | :--- | :--- |
-| [`README.md`](../README.md) | Public profile entrypoint | Hero, impact strip, case studies, repo navigator, open-source proof, stack, analytics, contact CTA |
+| [`README.md`](../README.md) | Public profile entrypoint | Hero, self-hosted action badges, impact strip, case studies, repo navigator, categorized open-source proof, stack, contact CTA |
 | [`docs/DESIGN_SYSTEM.md`](DESIGN_SYSTEM.md) | Brand, token, typography, responsive, motion, and quality rules | Personas, 60/30/10 color tokens, SVG architecture, accessibility and validation gates |
 | [`docs/PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md) | This master context pack | Repository purpose, public repo catalog, link migration map, maintenance workflow |
 | [`docs/flows/01_repo_reference_map.excalidraw`](flows/01_repo_reference_map.excalidraw) | Visual goal → capability → repository map | Excalidraw v2 diagram with bound labels and arrows |
 | [`docs/flows/README.md`](flows/README.md) | Diagram index | File purpose, open instructions, source references |
 | [`assets/`](../assets/) | Bespoke Light/Dark SVG pairs | Hero, impact strip, capabilities grid, conversion footer |
+| [`assets/badges/`](../assets/badges/) | Self-hosted action badges | Portfolio, Email, EZ Health, LinkedIn pure SVG badges |
 | [`Plans/Documentary/`](../Plans/Documentary/) | Documentary plans | `2026-12-27_18_04_TODO_PLAN.md` for this repo-navigator update |
-| [`EXECUTION_SUMMARY.md`](../EXECUTION_SUMMARY.md) | Change record | Previous implementation summary and validation notes |
-| `CVS/` | Private CV exports | Must remain unpublished; contains personal contact data |
+| [`EXECUTION_SUMMARY.md`](../EXECUTION_SUMMARY.md) | Change record | Implementation summaries and validation notes |
+| [`.gitignore`](../.gitignore) | Git hygiene | Prevents `CVS/`, `.DS_Store`, and `*.tmp` from being tracked |
+| `CVS/` | Private CV exports | Untracked from the git index (local files kept); must remain unpublished; prior history may still contain the PDFs until rewritten |
 | `marketing/` | Marketing briefs and copy specs | Source direction for profile messaging |
 
 ### Adaptive SVG asset pairs
@@ -46,9 +48,20 @@ Primary audience journeys:
 | `assets/hero-{dark,light}.svg` | `1200×320` | Identity, value proposition, proof chips, and `belal.impact.ts` code card |
 | `assets/impact-strip-{dark,light}.svg` | `1200×128` | Verified production metrics (`100+`, `-80%`, `50%`, `8h → 15m`) with source tags |
 | `assets/capabilities-{dark,light}.svg` | `1200×236` | Three-column “How I Help Teams & Founders” capability grid |
-| `assets/footer-{dark,light}.svg` | `1200×128` | Conversion close with contact strip and reliability subline |
+| `assets/footer-{dark,light}.svg` | `1200×128` | Conversion close with contact strip and zero-downtime reliability subline |
 
 All SVG pairs are embedded through native HTML `<picture>` elements with `prefers-color-scheme` sources, relative local paths, explicit dimensions/viewBox, and descriptive `alt` text. See [`docs/DESIGN_SYSTEM.md`](DESIGN_SYSTEM.md) for the full color-token and motion contract.
+
+### Self-hosted action badges (`assets/badges/`)
+
+Pure GitHub-safe SVGs (`height="28"`, `rx="6"`, inline vector icon, uppercase label, zero `<script>`, zero `foreignObject`, zero external fonts/images) replaced the previous `shields.io` hero action badges. The broken-on-Camo `GitHub Followers` shields badge was removed; the `komarev` Views badge remains as the only third-party hero badge.
+
+| Badge file | Dimensions | Fill | Label | Links to |
+| :--- | :--- | :--- | :--- | :--- |
+| `assets/badges/portfolio.svg` | `194×28` | `#4F46E5` Indigo | `EXPLORE PORTFOLIO` | `https://belal-hassan.com` |
+| `assets/badges/email.svg` | `137×28` | `#0284C7` Sky Cyan | `EMAIL BELAL` | `mailto:belal.hassan.saady@gmail.com` |
+| `assets/badges/ezhealth.svg` | `188×28` | `#059669` Emerald | `SEE EZ HEALTH LIVE` | `https://ezhealth.cloud` |
+| `assets/badges/linkedin.svg` | `210×28` | `#0A66C2` LinkedIn Blue | `CONNECT ON LINKEDIN` | `https://www.linkedin.com/in/bilal-hassan-8565ba191` |
 
 ---
 
@@ -68,6 +81,18 @@ The following repositories were verified through the GitHub API (`HTTP 200`, `ar
 | Linux automation, shell tooling & DevOps | [`bilal-micro/UbuntuCustomization`](https://github.com/bilal-micro/UbuntuCustomization) | Interactive Bash `theme-switcher.sh`; 8 palettes; selective shell/tmux/starship/terminal/editor/bar/GTK/MOTD theming; timestamped backups and rollback; Verity assistant helper | Bash, Python, Linux, SSH |
 | Enterprise API docs & messaging integrations | [`bilal-micro/WHSender-API-Docs`](https://github.com/bilal-micro/WHSender-API-Docs) | Public REST reference for WhatsApp automation endpoints: send, send-url, pause/resume queue controls | REST API documentation |
 
+### Verified visual previews and live demo
+
+All links below returned `HTTP 200` during the `2026-12-27` audit. `README.md` links each repo’s **Visual Preview** to its animated `.svg` (never to raw `showcase/demo.html`) and links `LeadForge`’s **Live Demo** to the verified page.
+
+| Repository | Visual Preview URL | Live Demo URL |
+| :--- | :--- | :--- |
+| `CVCustomizerAgents` | `https://github.com/bilal-micro/CVCustomizerAgents/blob/main/showcase/demo.svg` | — |
+| `hybrid-vector-search-engine` | `https://github.com/bilal-micro/hybrid-vector-search-engine/blob/main/showcase/architecture-simulation.svg` | — |
+| `LeadForge` | `https://github.com/bilal-micro/LeadForge/blob/main/showcase/demo.svg` | `https://belal-hassan.com/demos/scraper-pipeline` |
+| `SIP-Handler` | `https://github.com/bilal-micro/SIP-Handler/blob/main/showcase/architecture-flow.svg` | — |
+| `branch-report-hub` | `https://github.com/bilal-micro/branch-report-hub/blob/main/showcase/simulation.svg` | — |
+
 ### Secondary public repositories
 
 | Repository | Verified scope |
@@ -76,10 +101,13 @@ The following repositories were verified through the GitHub API (`HTTP 200`, `ar
 | [`bilal-micro/robot-car-nodemcu`](https://github.com/bilal-micro/robot-car-nodemcu) | NodeMCU `.ino` firmware, Android joystick APK, and Python ASGI/TCP-WebSocket bridge server |
 | [`bilal-micro/LeetCode`](https://github.com/bilal-micro/LeetCode) | C# algorithm and data-structure practice solutions |
 
-### Exclusions and security notes
+### Exclusions, removals and security notes
 
-- **`google-account-orchestrator`** is intentionally omitted from [`README.md`](../README.md) until its repository README’s credential-history warning is remediated. Do not link it publicly while live credentials or populated data remain in git history.
-- **`CVS/`** contains private CV exports and personal contact data. Keep it untracked/unpublished and do not move its contents into `README.md` or public assets.
+- **`google-account-orchestrator`** is intentionally omitted from [`README.md`](../README.md) (`Q1` decision): do not feature a GoLogin/browser-account bot on the executive profile, and its repository README warning remains a security concern.
+- **`Tunning-system-WPF`** is omitted until the repository is made public; `File Express` remains the WPF/C# production case study.
+- **`CVS/`** contains private CV exports and personal contact data. It is now untracked from the git index (`git rm -r --cached CVS/`) and ignored via `.gitignore`, while local PDFs stay on disk. **History caveat:** the 20 PDFs were previously committed (`1f9f88d`) and remain in git history until a separate history rewrite (e.g. `git filter-repo`) and force-push are approved.
+- **Removed `GitHub Followers` hero badge** and the **entire `## 📊 GitHub Analytics` section** (`Q2` decision): both duplicated navigation or relied on timing-out/blocked embed providers (`streak-stats.demolab.com`, `github-profile-summary-cards.vercel.app`).
+- **Messaging alignment (`Q3`):** Every reliability claim in `README.md` and `assets/footer-{dark,light}.svg` now uses `Zero-Downtime`; zero `99.9%` claims remain.
 - Forked repositories, scratch/test repos (`TEST`, `theme`), and legacy duplicate docs (`WHSender-APIDocs`) are excluded from the profile navigator.
 
 ---
@@ -101,24 +129,24 @@ Several repositories were renamed after earlier README revisions. Use the canoni
 
 Current section order in [`README.md`](../README.md):
 
-1. Adaptive hero `<picture>` + animated headline + primary CTA badges + GitHub social proof.
-2. Quick anchor navigation (includes `Find a Repo`).
+1. Adaptive hero `<picture>` + animated headline + four self-hosted action badges + `komarev` Views badge (no `GitHub Followers` badge).
+2. Quick anchor navigation (includes `Find a Repo`; no `Analytics` anchor).
 3. `## 📈 Verified Production Impact` — local impact-strip SVG and positioning quote.
 4. `## 🧭 How I Help` — capabilities SVG and bottleneck → fix → proof table.
 5. `## 🏗️ Production Case Studies` — EZ Health, WhSender, Intishar, File Express, SieraNet.
 6. `## 🔎 Find What You're Looking For` — goal/strength → verified repository routing table.
-7. `## 🚀 Open-Source Proof` — flagship repository cards plus collapsible secondary-public-repo list.
+7. `## 🚀 Open-Source Proof` — three categorized tables (**AI & Data Systems**, **Desktop, Systems & Binary Tooling**, **Automation, Infra & Docs**) with `Diagrams` / `Visual Preview` / `Live Demo` links, followed by a collapsible secondary-public-repo list.
 8. `## 🛠️ Tech Stack` — skill icon grid and collapsible stack/education details.
-9. `## 📊 GitHub Analytics` — adaptive summary, stats, language, and streak cards.
-10. `## 🤝 Work With Me` — dual-track recruiter/founder CTA and direct contact links.
+9. `## 🤝 Work With Me` — dual-track recruiter/founder CTA and direct contact links.
 
 ### Markup and accessibility conventions
 
 - Escape ampersands in HTML tables/markup as `&amp;`.
 - Use native `<picture>` with `prefers-color-scheme: dark` and `light` sources for every local SVG pair.
-- Use descriptive `alt` text and `width="100%"` on local banner images.
+- Use descriptive `alt` text and `width="100%"` on local banner images; use self-hosted `./assets/badges/*.svg` (`height="28"`) for hero action badges.
 - Use GitHub GFM anchor slugs for internal navigation. For headings with leading emoji, verify the generated slug includes the leading hyphen (for example, `## 🚀 Open-Source Proof` → `#-open-source-proof`).
 - Prefer concise tables for scannable proof; put secondary/older material in `<details>`.
+- Never link raw `showcase/demo.html` as a simulator; use the repo's verified `showcase/*.svg` as **Visual Preview** and only live-verified pages as **Live Demo**.
 - Keep `README.md` under 300 lines and all Markdown docs under 600 lines.
 
 ---
@@ -131,13 +159,14 @@ When adding or updating a public repository reference:
 2. **Verify claims in code/docs:** Read the repository `README.md`, `docs/`, `showcase/`, and relevant source tree before writing architecture claims. Link only paths that exist.
 3. **Add to both layers:**
    - Add a goal row to `## 🔎 Find What You're Looking For` if it introduces a new visitor skill/goal.
-   - Add or update the repository card in `## 🚀 Open-Source Proof` (or the secondary `<details>` block).
-4. **Check security hygiene:** Never link repositories with exposed credentials, live tokens, personal contact data, or `CVS/`-style private exports.
+   - Add or update the repository card in the matching `## 🚀 Open-Source Proof` category table (or the secondary `<details>` block).
+4. **Check security hygiene:** Never link repositories with exposed credentials, live tokens, personal contact data, or `CVS/`-style private exports. Confirm `git ls-files CVS/` returns no output.
 5. **Validate documentation:**
    - Check all new/updated URLs with an HTTP status probe.
    - Check HTML tag balance, `&amp;` escaping, and internal anchor-slug parity.
+   - Validate all SVGs (XML, `viewBox`, `role="img"`, `<title>`, `prefers-reduced-motion`, zero `<script>`).
    - Validate Excalidraw JSON schema, unique IDs, and non-dangling binding references.
-   - Inspect `git diff` to confirm only documentation/diagram/plan files changed.
+   - Inspect `git diff` to confirm only documentation/diagram/plan/asset files changed.
 6. **Update records:** Append completed work to [`EXECUTION_SUMMARY.md`](../EXECUTION_SUMMARY.md) and refresh this context pack if the repo catalog, links, or asset inventory changed.
 
 ---
@@ -146,5 +175,8 @@ When adding or updating a public repository reference:
 
 - **Dedicated navigator plus curated proof:** The goal-based routing table answers “if I want to see X, where do I look?” while the proof table supplies architecture detail and stack tags.
 - **No live credentials or unverified claims:** The navigator excludes `google-account-orchestrator` and only cites capabilities verified in the linked repository’s public content.
+- **Self-hosted hero badges over shields.io:** Local `assets/badges/*.svg` assets guarantee rendering on GitHub Camo, remove the broken `linkedin` Simple Icons slug, and drop the unnecessary `GitHub Followers` badge.
+- **No third-party analytics wall:** Removing `## 📊 GitHub Analytics` avoids timing-out/blocked providers and keeps the profile focused on verified proof and contact CTAs.
+- **Zero-Downtime messaging parity:** All reliability copy across `README.md` and footer SVGs uses `Zero-Downtime` to match the hero and impact strips.
 - **Secondary repos behind `<details>`:** Keeps the profile compact on mobile while preserving access to older work.
 - **Diagram as code:** The Excalidraw reference map lives in-repo so it can be opened, edited, and version-reviewed like the rest of the documentation.
