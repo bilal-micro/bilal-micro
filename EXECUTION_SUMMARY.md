@@ -132,3 +132,27 @@
 - Confirm the `hybrid-vector-search-engine` wording choice (live README in-memory NumPy store vs. GitHub description mentioning pgvector HNSW); update both if the repository code/README is later aligned.
 - Open `docs/flows/01_repo_reference_map.excalidraw` in Excalidraw to confirm the 10-row layout renders cleanly.
 - Keep `CVS/` private; history rewrite for prior PDF commits remains pending.
+
+---
+
+## Interactive Fiction Game Repository Addition (2026-12-29)
+
+### What Was Done
+- **Verified new public repository:** Confirmed `https://github.com/bilal-micro/The-Days-of-the-Broken-Bridge-Game` is public, non-archived, default branch `master`, primary language `Rust`; `tree/master/docs/flows`, `blob/master/docs/PROJECT_CONTEXT.md`, and `blob/master/title_after.png` all returned `HTTP 200`.
+- **Updated `README.md`:** Added an 11th row to **Find What You're Looking For** and a new **Interactive Fiction & Game Engineering** table at the end of **Open-Source Proof**, with spoiler-free architecture copy, `Diagrams`, `Architecture`, and `Title Screen` links (static PNG; `Visual Preview` reserved for animated SVGs). Tech Stack strip, hero, badges, anchors, and existing tables untouched.
+- **Updated `docs/PROJECT_CONTEXT.md`:** Refreshed verification header (`b0352a4`, `2026-12-29`), added the flagship row (note: default branch `master`), added the title-screen preview row, updated verified public repo count (`13` → `14`) and Section 5 to five proof tables.
+- **Expanded Excalidraw map:** Added row 11 (`left_11`/`right_11` + bound labels + `arrow_11`) at `y=1325`, moved footer to `y=1453`, refreshed footer verification date; updated `docs/flows/README.md` to 11 rows.
+- **Validated:** Excalidraw JSON schema/bindings, HTTP links, line counts, `git ls-files CVS/` empty, and change scope.
+
+### Changes Made
+- **Modified:** `README.md`
+- **Modified:** `docs/PROJECT_CONTEXT.md`
+- **Modified:** `docs/flows/01_repo_reference_map.excalidraw`
+- **Modified:** `docs/flows/README.md`
+- **Created:** `Plans/Documentary/2026-12-29_17_34_TODO_PLAN.md`
+- **Updated:** `EXECUTION_SUMMARY.md`
+
+### Needs Review
+- Preview `README.md` in GitHub Light/Dark modes to confirm the new fifth proof subsection and 11-row navigator wrap cleanly.
+- Open `docs/flows/01_repo_reference_map.excalidraw` in Excalidraw to confirm the 11-row layout renders cleanly.
+- Keep `CVS/` private; history rewrite for prior PDF commits remains pending.

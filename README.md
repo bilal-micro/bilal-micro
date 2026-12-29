@@ -105,6 +105,7 @@
 | **High-concurrency VoIP &amp; C#/.NET architecture** | Bulk SIP registration, concurrent outbound dialing, Attended/Blind transfers, and lock-guarded logging via Ozeki SDK | **[SIP-Handler](https://github.com/bilal-micro/SIP-Handler)** |
 | **Zero-server desktop apps &amp; cloud workflow automation** | Firebase Storage intake, RTDB lab roster, role-gated navigation, and Google Drive + Gmail distribution with no custom backend | **[branch-report-hub](https://github.com/bilal-micro/branch-report-hub)** |
 | **Linux automation, shell tooling &amp; DevOps** | 8 palettes with live truecolor preview across shell, tmux, editors, GTK desktop, and SSH MOTD with backups + rollback | **[UbuntuCustomization](https://github.com/bilal-micro/UbuntuCustomization)** |
+| **Deterministic game engines, Rust, RTL Arabic & multi-platform builds** | 60 Hz Rust simulation core, pre-shaped Arabic RTL and MSDF build pipeline, hidden multi-axis branching, versioned saves, procedural synth audio, and Desktop/Android/WASM targets | **[The-Days-of-the-Broken-Bridge-Game](https://github.com/bilal-micro/The-Days-of-the-Broken-Bridge-Game)** |
 
 ---
 
@@ -141,6 +142,12 @@
 | Repository | Architecture &amp; Outcome | Stack |
 | :--- | :--- | :--- |
 | **[UbuntuCustomization](https://github.com/bilal-micro/UbuntuCustomization)** | Interactive Bash suite (`theme-switcher.sh`) applying 8 palettes with live truecolor preview across shell, tmux, starship, terminal, editors, bars, GTK desktop, and SSH MOTD with safe backups + rollback. | `Bash` `Python` `Linux` `SSH` |
+
+### Interactive Fiction & Game Engineering
+
+| Repository | Architecture & Outcome | Stack |
+| :--- | :--- | :--- |
+| **[The-Days-of-the-Broken-Bridge-Game](https://github.com/bilal-micro/The-Days-of-the-Broken-Bridge-Game)** | Spoiler-free overview of *Days of the Broken Bridge* («أيام الجسر المقطوع»): deterministic `60 Hz` Rust (`edition 2024`) narrative engine on MindPalace — 20 scenes across 4 chapters, 6 endings, hidden 4-axis psychological/moral state and trust branching, live notebook and 7-character dossier, pre-shaped Arabic RTL + subsetted MSDF font pipeline, versioned saves, procedural synth audio, and Desktop/Android/WASM targets. [Diagrams](https://github.com/bilal-micro/The-Days-of-the-Broken-Bridge-Game/tree/master/docs/flows) · [Architecture](https://github.com/bilal-micro/The-Days-of-the-Broken-Bridge-Game/blob/master/docs/PROJECT_CONTEXT.md) · [Title Screen](https://github.com/bilal-micro/The-Days-of-the-Broken-Bridge-Game/blob/master/title_after.png) | `Rust` `MindPalace` `Python` `MSDF` `Android` `WASM` |
 
 <details>
   <summary><strong>More public repos (older experiments &amp; prototypes)</strong></summary>

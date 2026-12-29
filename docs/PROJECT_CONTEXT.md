@@ -1,6 +1,6 @@
 # Project Context — `bilal-micro` GitHub Profile
 
-> Master context pack for the `bilal-micro` profile repository. It documents the profile README, adaptive SVG assets, self-hosted action badges, brand design system, verified public-repository catalog, and safe maintenance workflow. Last verified against `main` at `413aa04`; audited `2026-12-28` (three Architecture Showcases published, dead/private links removed).
+> Master context pack for the `bilal-micro` profile repository. It documents the profile README, adaptive SVG assets, self-hosted action badges, brand design system, verified public-repository catalog, and safe maintenance workflow. Last verified against `main` at `b0352a4`; audited `2026-12-29` (three Architecture Showcases published, dead/private links removed, `The-Days-of-the-Broken-Bridge-Game` added).
 
 ---
 
@@ -90,6 +90,7 @@ These documentation-only mirrors publish the architecture, ADRs, flows, sanitize
 | Zero-server desktop apps & cloud workflow automation | [`bilal-micro/branch-report-hub`](https://github.com/bilal-micro/branch-report-hub) | WPF desktop client; Firebase Realtime Database + Storage for lab accounts and monthly `.xlsx` reports; role-gated navigation; Google Drive API v3 upload + permissions; Gmail API v1 distribution; no custom backend; `docs/flows/` + `showcase/` | C#, .NET, WPF, Firebase, Google APIs |
 | Automotive/ECU binary parsing, XML profiles & fail-closed patching | [`bilal-micro/Tunning-system-WPF`](https://github.com/bilal-micro/Tunning-system-WPF) | Offline-first 6-project layered WPF/MVVM + .NET solution; MaterialDesign shell; XXE-hardened XML vendor-profile loader; ISO 15031-6 DTC binary parser; parameterized `Sum`/`Xor`/`CRC` checksums; fail-closed binary patching with `DryRun` and atomic `.bak` writes; 61 xUnit facts; CI on `windows-latest`; `docs/flows/` + `docs/assets/`; zero OEM firmware bundled | C#, .NET, WPF, MVVM, xUnit |
 | Linux automation, shell tooling & DevOps | [`bilal-micro/UbuntuCustomization`](https://github.com/bilal-micro/UbuntuCustomization) | Interactive Bash `theme-switcher.sh`; 8 palettes; live truecolor preview; selective shell/tmux/starship/terminal/editor/bar/GTK/MOTD theming; timestamped backups and rollback; Verity assistant helper | Bash, Python, Linux, SSH |
+| Deterministic game engine, Rust, RTL Arabic & multi-platform builds | [`bilal-micro/The-Days-of-the-Broken-Bridge-Game`](https://github.com/bilal-micro/The-Days-of-the-Broken-Bridge-Game) | Default branch `master`. Spoiler-free summary of *Days of the Broken Bridge* («أيام الجسر المقطوع»): deterministic `60 Hz` Rust (`edition 2024`) narrative engine on MindPalace; 20 scenes across 4 chapters; 6 endings; hidden 4-axis psychological/moral state and trust branching; live notebook (74 defined / 32 active entries) and 7-character dossier; pre-shaped Arabic RTL build pipeline (`arabic_reshaper`, `python-bidi`, `fontTools`, `Pillow`) with subsetted *Noto Naskh Arabic* MSDF font atlas; versioned saves; procedural synth audio; 16-bit pixel art (10 backgrounds, 24 portraits); Desktop Host, Android (`cdylib` APK/AAB), and WebAssembly targets; `docs/flows/` + `docs/PROJECT_CONTEXT.md` | Rust, MindPalace, Python, MSDF, Android, WASM |
 
 ### Verified visual previews and live demo
 
@@ -106,8 +107,9 @@ All links below returned `HTTP 200` during the `2026-12-28` audit. `README.md` l
 | `Tunning-system-WPF` | `https://github.com/bilal-micro/Tunning-system-WPF/blob/main/docs/assets/flow-simulation.svg` | — |
 | `SIP-Handler` | `https://github.com/bilal-micro/SIP-Handler/blob/main/showcase/architecture-flow.svg` | — |
 | `branch-report-hub` | `https://github.com/bilal-micro/branch-report-hub/blob/main/showcase/simulation.svg` | — |
+| `The-Days-of-the-Broken-Bridge-Game` | `https://github.com/bilal-micro/The-Days-of-the-Broken-Bridge-Game/blob/master/title_after.png` (static PNG, linked as **Title Screen**) | — |
 
-`Tunning-system-WPF` links its **Visual Preview** to `docs/assets/flow-simulation.svg`; its pre-rewrite `showcase/demo.html` is intentionally not linked. Architecture Showcases link their ADR folders (`docs/05_adrs` for MainFlow and WHSender, `docs/07-adrs` for EZ Health).
+`Tunning-system-WPF` links its **Visual Preview** to `docs/assets/flow-simulation.svg`; its pre-rewrite `showcase/demo.html` is intentionally not linked. `The-Days-of-the-Broken-Bridge-Game` uses `master` and its only visual asset is the static `title_after.png`; **Visual Preview** stays reserved for animated SVGs. Architecture Showcases link their ADR folders (`docs/05_adrs` for MainFlow and WHSender, `docs/07-adrs` for EZ Health).
 
 ### Secondary public repositories
 
@@ -125,7 +127,7 @@ All links below returned `HTTP 200` during the `2026-12-28` audit. `README.md` l
 - **`CVS/`** contains private CV exports and personal contact data. It is now untracked from the git index (`git rm -r --cached CVS/`) and ignored via `.gitignore`, while local PDFs stay on disk. **History caveat:** the 20 PDFs were previously committed (`1f9f88d`) and remain in git history until a separate history rewrite (e.g. `git filter-repo`) and force-push are approved.
 - **Removed `GitHub Followers` hero badge** and the **entire `## 📊 GitHub Analytics` section** (`Q2` decision): both duplicated navigation or relied on timing-out/blocked embed providers (`streak-stats.demolab.com`, `github-profile-summary-cards.vercel.app`).
 - **Messaging alignment (`Q3`):** Every reliability claim in `README.md` and `assets/footer-{dark,light}.svg` now uses `Zero-Downtime`; zero `99.9%` claims remain.
-- Forked repositories, scratch/test repos (`TEST`, `theme`), and legacy duplicate docs (`WHSender-APIDocs`) are excluded from the profile navigator. The 13 verified public non-fork, non-archived repositories consist of this profile repo, the 3 Architecture Showcases, 7 engineering repositories, `robot-car-nodemcu`, and the excluded `google-account-orchestrator`.
+- Forked repositories, scratch/test repos (`TEST`, `theme`), and legacy duplicate docs (`WHSender-APIDocs`) are excluded from the profile navigator. The 14 verified public non-fork, non-archived repositories consist of this profile repo, the 3 Architecture Showcases, 8 engineering repositories, `robot-car-nodemcu`, and the excluded `google-account-orchestrator`.
 
 ---
 
@@ -154,7 +156,7 @@ Current section order in [`README.md`](../README.md):
 4. `## 🧭 How I Help` — capabilities SVG and bottleneck → fix → proof table.
 5. `## 🏗️ Production Case Studies` — EZ Health, WhSender, Intishar, File Express, SieraNet.
 6. `## 🔎 Find What You're Looking For` — goal/strength → verified repository routing table.
-7. `## 🚀 Open-Source Proof` — four categorized tables (**Architecture & System Design Showcases**, **AI, Search & Data Systems**, **Desktop, Systems & Binary Tooling**, **Automation & Infra**) with `Docs & ADRs` / `Diagrams` / `Visual Preview` / `Live Demo` links, followed by a collapsible secondary-public-repo list (`robot-car-nodemcu` only).
+7. `## 🚀 Open-Source Proof` — five categorized tables (**Architecture & System Design Showcases**, **AI, Search & Data Systems**, **Desktop, Systems & Binary Tooling**, **Automation & Infra**, **Interactive Fiction & Game Engineering**) with `Docs & ADRs` / `Diagrams` / `Visual Preview` / `Title Screen` / `Live Demo` links, followed by a collapsible secondary-public-repo list (`robot-car-nodemcu` only).
 8. `## 🛠️ Tech Stack` — skill icon grid and collapsible stack/education details.
 9. `## 🤝 Work With Me` — dual-track recruiter/founder CTA and direct contact links.
 
